@@ -67,6 +67,7 @@ public class DialogueScript : MonoBehaviour
                 DialogueCanvas.SetActive(true);
                 PauseController.SetPause(true);
                 S_UIManager.Instance.ShowUI(false);
+
                 StartNewDialogue(currentCharacter.dialogueData[0]);
             }
         }

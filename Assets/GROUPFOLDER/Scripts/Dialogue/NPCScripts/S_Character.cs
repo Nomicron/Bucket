@@ -23,7 +23,7 @@ public class Character : MonoBehaviour
     [SerializeField]
     int maxTrust = 100;
 
-    int currentTrust = 50;
+    int currentTrust = 49;
 
     public string NPCName => name;
     public int CurrentTrust => currentTrust;

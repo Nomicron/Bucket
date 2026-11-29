@@ -55,7 +55,11 @@ public class OptionManagerScript : MonoBehaviour
         {
             dialogueScript.CurrentCharacter.AddClue(option.clueText);
         }
-
-        dialogueScript.StartNewDialogue(option.nextDialogue);
+        if (dialogueScript.CurrentCharacter.CurrentTrust <= 50)
+        {
+            dialogueScript.StartNewDialogue(option.nextDialogueStandard);
+        }
+        else 
+            dialogueScript.StartNewDialogue(option.nextDialogueTrusted);
     }
 }
