@@ -1,5 +1,11 @@
+using NUnit.Framework.Constraints;
 using TMPro;
 using UnityEngine;
+
+public enum NotificationChange
+{
+    Trust, Connection, NoConnection, Clue
+}
 
 public class S_Notification : MonoBehaviour
 {
@@ -18,7 +24,6 @@ public class S_Notification : MonoBehaviour
     void Start()
     {
         notificationText.alpha = 0f;
-        ChangeNotificationText(false);
     }
 
     // Update is called once per frame
@@ -32,19 +37,37 @@ public class S_Notification : MonoBehaviour
         }
     }
 
-    public void ShowNotification()
+    public void ShowNotification(NotificationChange type)
     {
+        notificationText.text = GetMessage(type);
         timer = duration;
     }
-    public void ChangeNotificationText(bool isTrust)
+
+    string GetMessage(NotificationChange type) 
     {
-        if(isTrust)
+        switch (type) 
         {
-            notificationText.text = "Trust has changed";
-        }
-        else
-        {
-            notificationText.text = "You've got mail!";
+            case NotificationChange.Trust:
+                return "Trust has changed";
+            case NotificationChange.Connection:
+                return "Connection made!";
+            case NotificationChange.NoConnection:
+                return "Connection no bueno!";
+            case NotificationChange.Clue:
+                return "You got mail!";
+            default:
+                return "Nothing";
         }
     }
+    //public void ChangeNotificationText(bool isTrust)
+    //{
+    //    if(isTrust)
+    //    {
+    //        notificationText.text = "Trust has changed";
+    //    }
+    //    else 
+    //    {
+    //        notificationText.text = "You've got mail!";
+    //    }
+    //}
 }

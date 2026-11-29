@@ -33,6 +33,7 @@ public class roomManager : MonoBehaviour
 
     public void ExitRoom(roomScript room)
     {
+  
         if (currentRoom == room)
         {
             Debug.Log("Player left room: " + room.roomName);

@@ -85,18 +85,20 @@ public class S_ConnectionsPage : MonoBehaviour
 
     void TryConnect() 
     {
-        Debug.Log($"TryConnect called. A has selection: {panelA.HasSelection}, B has selection: {panelB.HasSelection}");
+
         if (!panelA.HasSelection || !panelB.HasSelection) 
         {
             return;
         }
-        Debug.Log($"A: [{panelA.Character}] [{panelA.SelectedStatement}] | B: [{panelB.Character}] [{panelB.SelectedStatement}]");
+
+        bool found = false;
+
         foreach (var c in connections) 
         {
             bool direct = c.characterA == panelA.Character && c.statementA == panelA.SelectedStatement && c.characterB == panelB.Character && c.statementB == panelB.SelectedStatement;
 
             bool swapped = c.characterA == panelB.Character && c.statementA == panelB.SelectedStatement && c.characterB == panelA.Character && c.statementB == panelA.SelectedStatement;
-            Debug.Log($"Entry: [{c.characterA}] [{c.statementA}] | [{c.characterB}] [{c.statementB}]");
+
             if (direct || swapped) 
             {
                 if (!string.IsNullOrEmpty(c.infoForA) && c.characterA != null) 
@@ -107,8 +109,17 @@ public class S_ConnectionsPage : MonoBehaviour
                 {
                     c.characterB.AddInfo(c.infoForB);
                 }
+                found = true;
                 break;
-            }
+            }  
+        }
+        if (found) 
+        {
+            S_Notification.Instance.ShowNotification(NotificationChange.Connection);
+        }
+        else 
+        {
+            S_Notification.Instance.ShowNotification(NotificationChange.NoConnection);
         }
 
         panelA.ClearSelection();

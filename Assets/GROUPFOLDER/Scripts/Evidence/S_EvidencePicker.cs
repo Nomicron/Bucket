@@ -27,7 +27,7 @@ public class S_EvidencePicker : MonoBehaviour
 
             if (!string.IsNullOrEmpty(evidence.evidenceText) && S_Notification.Instance != null)
             {
-                S_Notification.Instance.ShowNotification();
+                S_Notification.Instance.ShowNotification(NotificationChange.Clue);
             }
 
         }

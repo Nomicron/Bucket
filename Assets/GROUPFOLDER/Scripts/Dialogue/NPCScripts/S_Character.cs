@@ -37,8 +37,8 @@ public class Character : MonoBehaviour
         currentTrust = Mathf.Clamp(currentTrust + amount, 0, maxTrust);
 
         onTrustChanged?.Invoke(currentTrust, maxTrust);
-        S_Notification.Instance.ChangeNotificationText(true);
-        S_Notification.Instance.ShowNotification();
+        //S_Notification.Instance.ChangeNotificationText(true);
+        S_Notification.Instance.ShowNotification(NotificationChange.Trust);
     }
 
     public void AddClue(string clue) 
@@ -46,7 +46,7 @@ public class Character : MonoBehaviour
         if (clues.Contains(clue)) return;
 
         clues.Add(clue);
-        S_Notification.Instance.ShowNotification();
+        S_Notification.Instance.ShowNotification(NotificationChange.Clue);
     }
 
     public void AddStatement(string a) 
@@ -54,6 +54,7 @@ public class Character : MonoBehaviour
         if (!statements.Contains(a)) 
         {
             statements.Add(a);
+            S_Notification.Instance.ShowNotification(NotificationChange.Clue);
         }
     }
 
@@ -64,7 +65,7 @@ public class Character : MonoBehaviour
             return;
         }
         info.Add(text);
-        S_Notification.Instance.ShowNotification();
+        S_Notification.Instance.ShowNotification(NotificationChange.Clue);
     }
 
     void Start()
