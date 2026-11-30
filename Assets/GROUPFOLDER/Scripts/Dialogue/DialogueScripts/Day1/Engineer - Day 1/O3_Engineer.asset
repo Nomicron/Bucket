@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: O3_Engineer
   m_EditorClassIdentifier: Assembly-CSharp::DialogueOption
   optionText: Did you kill the CEO?
-  nextDialogue: {fileID: 11400000, guid: 05895ec9ff142d04782ef8d41e5c38ec, type: 2}
+  nextDialogueStandard: {fileID: 11400000, guid: 05895ec9ff142d04782ef8d41e5c38ec, type: 2}
+  nextDialogueTrusted: {fileID: 11400000, guid: 9695b6cbebe49be41af5450568e1a539, type: 2}
   acceptQuest: 0
   givesClue: 0
   clueText: 
   givesEvidence: 1
   evidenceId: Enginer
   evidenceDisplayText: Kill the butler
+  trusted: 0

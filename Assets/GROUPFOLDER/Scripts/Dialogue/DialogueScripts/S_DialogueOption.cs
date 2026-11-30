@@ -4,7 +4,8 @@ using UnityEngine;
 public class DialogueOption : ScriptableObject
 {
     public string optionText;
-    public DialogueData nextDialogue;
+    public DialogueData nextDialogueStandard;
+    public DialogueData nextDialogueTrusted;
 
     [Header("Quest")]
     public bool acceptQuest;
