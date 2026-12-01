@@ -23,6 +23,6 @@ public class S_ComicController : MonoBehaviour
         yield return new WaitForSeconds(5f);
 
         // Switch to the Day1 scene
-        SceneManager.LoadScene("Day1");
+        SceneManager.LoadScene("Day 1");
     }
 }
