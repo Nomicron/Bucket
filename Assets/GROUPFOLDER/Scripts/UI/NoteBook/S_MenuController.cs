@@ -12,7 +12,6 @@ public class MenuController : MonoBehaviour
 
     bool notebookOpen = false;
     bool tutorialOpen = false;
-    bool hasShownTutorial = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -20,6 +19,11 @@ public class MenuController : MonoBehaviour
         menuCanvas.SetActive(false);
         UINotebookOpen.SetActive(false);
         tutorialGUI.SetActive(false);
+    }
+
+    private void Start()
+    {
+        OpenTutorial();
     }
 
     // Update is called once per frame
@@ -57,11 +61,10 @@ public class MenuController : MonoBehaviour
             return;
         }
 
-        if (Keyboard.current.hKey.wasPressedThisFrame || (!hasShownTutorial && tutorialGUI != null && CleaningModeController.InCleaningMode))
+        if (Keyboard.current.hKey.wasPressedThisFrame)
         {
             if (!tutorialOpen)
             {
-                hasShownTutorial = true;
                 OpenTutorial();
             }
             else
@@ -122,10 +125,23 @@ public class MenuController : MonoBehaviour
         if (notebookOpen == true || tutorialOpen == true) 
         {
             PauseController.SetPause(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
         else 
         {
             PauseController.SetPause(false);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+        
+    }
+    private void LateUpdate()
+    {
+        if(notebookOpen || tutorialOpen) 
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
     }
 }
