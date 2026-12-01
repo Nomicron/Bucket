@@ -8,7 +8,7 @@ public class ObjectiveManager : MonoBehaviour
     public static ObjectiveManager Instance;
 
     [SerializeField] public roomManager roomManager;
-
+    public bool hasCleaningSupplies = false;
     [SerializeField] public Task collectSuppliesTask;
     [SerializeField] public Task disposeSuppliesTask;
     [SerializeField] public string nextSceneName;
@@ -108,6 +108,7 @@ public class ObjectiveManager : MonoBehaviour
         {
             collectSuppliesTask.state = TaskState.ObjectiveCompleted;
             activeTasks.Remove(collectSuppliesTask);
+            hasCleaningSupplies = true;
             StartAllTasks();
             return;
         }
@@ -118,6 +119,7 @@ public class ObjectiveManager : MonoBehaviour
             disposeSuppliesTask.state = TaskState.ObjectiveCompleted;
             activeTasks.Remove(disposeSuppliesTask);
             questUI.UpdateUI();
+            hasCleaningSupplies = false;
 
             if (!string.IsNullOrEmpty(nextSceneName))
                 SceneManager.LoadScene(nextSceneName);

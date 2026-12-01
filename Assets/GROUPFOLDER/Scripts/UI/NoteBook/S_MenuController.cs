@@ -12,7 +12,6 @@ public class MenuController : MonoBehaviour
 
     bool notebookOpen = false;
     bool tutorialOpen = false;
-    bool hasShownTutorial = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -20,6 +19,11 @@ public class MenuController : MonoBehaviour
         menuCanvas.SetActive(false);
         UINotebookOpen.SetActive(false);
         tutorialGUI.SetActive(false);
+    }
+
+    private void Start()
+    {
+        OpenTutorial();
     }
 
     // Update is called once per frame
@@ -57,11 +61,10 @@ public class MenuController : MonoBehaviour
             return;
         }
 
-        if (Keyboard.current.hKey.wasPressedThisFrame || (!hasShownTutorial && tutorialGUI != null && CleaningModeController.InCleaningMode))
+        if (Keyboard.current.hKey.wasPressedThisFrame)
         {
             if (!tutorialOpen)
             {
-                hasShownTutorial = true;
                 OpenTutorial();
             }
             else
@@ -79,7 +82,6 @@ public class MenuController : MonoBehaviour
         menuCanvas.SetActive(true);
         UINotebookOpen.SetActive(true);
 
-        PauseController.SetPause(true);
         UpdatePause();
     }
 
@@ -91,7 +93,6 @@ public class MenuController : MonoBehaviour
         menuCanvas.SetActive(false);
         UINotebookOpen.SetActive(false);
 
-        PauseController.SetPause(false);
         UpdatePause();
     }
 
@@ -102,7 +103,6 @@ public class MenuController : MonoBehaviour
 
         tutorialGUI.SetActive(true);
 
-        PauseController.SetPause(true);
         UpdatePause();
     }
 
@@ -112,20 +112,34 @@ public class MenuController : MonoBehaviour
         tutorialOpen = false;
 
         tutorialGUI.SetActive(false);
-
-        PauseController.SetPause(false);
         UpdatePause();
     }
 
     void UpdatePause()
     {
+
         if (notebookOpen == true || tutorialOpen == true) 
         {
             PauseController.SetPause(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
         else 
         {
             PauseController.SetPause(false);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+        Debug.Log($"AFTER: timeScale={Time.timeScale}, lock={Cursor.lockState}");
+
+    }
+    private void LateUpdate()
+    {
+        if(notebookOpen || tutorialOpen) 
+        {
+            PauseController.SetPause(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
     }
 }

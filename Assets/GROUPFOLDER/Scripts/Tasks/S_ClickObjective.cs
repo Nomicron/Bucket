@@ -30,5 +30,6 @@ public class ClickObjective : ObjectiveMechanics
         }
 
         Finish();
+        gameObject.SetActive(false);
     }
 }

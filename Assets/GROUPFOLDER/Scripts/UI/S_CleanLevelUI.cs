@@ -21,7 +21,7 @@ public class S_CleanLevelUI : MonoBehaviour
     {
         float normalizedCleanLevel = Mathf.Clamp01(cleanLevel / maxCleanAmount);
 
-        cleanLeveltext.text = $"{room.roomName}, Clean Level: {cleanLevel:F2}%";
+        cleanLeveltext.text = $"{room.roomName}";
         cleanBar.fillAmount = normalizedCleanLevel;
         cleanBar.color = cleanGradient.Evaluate(normalizedCleanLevel);
 

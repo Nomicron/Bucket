@@ -27,8 +27,13 @@ public class dustScript : ObjectiveMechanics
 
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
-            ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward
-         );
+            ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
+
+            if (!ObjectiveManager.Instance.hasCleaningSupplies)
+            {
+                Debug.Log("Can't clean without supplies!");
+                return;
+            }
 
             if (Physics.Raycast(ray, out RaycastHit hit, interactionDistance))
             {

@@ -108,6 +108,11 @@ public class PickUpObject : ObjectiveMechanics
         {
             return;
         }
+        if (!ObjectiveManager.Instance.hasCleaningSupplies)
+        {
+            Debug.Log("Can't clean without supplies!");
+            return;
+        }
         dist = Vector3.Distance(transform.position, tempParent.transform.position);
         if (dist <= maxDist)
         {
