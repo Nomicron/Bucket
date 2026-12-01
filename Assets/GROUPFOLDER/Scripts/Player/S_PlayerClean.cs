@@ -85,6 +85,11 @@ public class Cleaning : MonoBehaviour
 
     void TryEnterCleaningMode()
     {
+        if (!ObjectiveManager.Instance.hasCleaningSupplies)
+        {
+            Debug.Log("Can't clean without supplies!");
+            return;
+        }
 
         if (rayController.TryGetHit(out RaycastHit hit))
         {
@@ -142,6 +147,12 @@ public class Cleaning : MonoBehaviour
         {
             return;
         }
+
+        //if (!ObjectiveManager.Instance.hasCleaningSupplies)
+        //{
+        //    Debug.Log("Can't clean without supplies! Handle cleaning");
+        //    return;
+        //}
 
         switch (stainType) 
         {
