@@ -89,7 +89,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b55e1a12b785ce347a8e74b9b77d5163, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::roomScript
-  roomName: reception
+  roomName: Reception
+  cleanLevel: 0
+  isCleaned: 0
+  givesTrust: 0
+  mainCharacter: {fileID: 0}
+  questsInRoom: []
 --- !u!136 &349747512458151887
 CapsuleCollider:
   m_ObjectHideFlags: 0
