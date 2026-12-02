@@ -8,6 +8,7 @@ public class ObjectiveManager : MonoBehaviour
     public static ObjectiveManager Instance;
 
     [SerializeField] public roomManager roomManager;
+    [SerializeField] public GameObject cleanLevelUI;
     public bool hasCleaningSupplies = false;
     [SerializeField] public Task collectSuppliesTask;
     [SerializeField] public Task disposeSuppliesTask;
@@ -16,12 +17,14 @@ public class ObjectiveManager : MonoBehaviour
     [SerializeField] public List<Quest> activeQuests = new List<Quest>();
     [SerializeField] public List<Task> allTasks = new List<Task>();
 
-     public List<Task> activeTasks = new List<Task>();
+    public List<Task> activeTasks = new List<Task>();
     public List<Task> cleaningTasks = new List<Task>();
 
     public QuestUI questUI;
 
     private Task firstTask;
+
+    public bool firsttaskcomplete = false;
 
     private void Awake()
     {
@@ -38,10 +41,18 @@ public class ObjectiveManager : MonoBehaviour
             collectSuppliesTask.state = TaskState.InProgress;
             activeTasks.Add(collectSuppliesTask);
             questUI.UpdateUI();
+
             return;
         }
 
         StartAllTasks();
+
+    }
+
+    private void Update()
+    {
+        if (!firsttaskcomplete)
+            cleanLevelUI.gameObject.SetActive(false);
     }
 
     private void StartAllTasks()
@@ -72,7 +83,7 @@ public class ObjectiveManager : MonoBehaviour
             quest.state = QuestState.InProgress;
             activeQuests.Add(quest);
             questUI.UpdateUI();
-           // Debug.Log($"Accepted Quest: {quest.title}");
+            // Debug.Log($"Accepted Quest: {quest.title}");
         }
     }
 
@@ -85,7 +96,7 @@ public class ObjectiveManager : MonoBehaviour
             TrustController.Instance.AddTrust(q.character, 10); // Increase trust by 10 points for the character associated with the quest.
             questUI.UpdateUI();
 
-           // Debug.Log($"Quest completed for: {q.title}. Return to the quest giver!");
+            // Debug.Log($"Quest completed for: {q.title}. Return to the quest giver!");
         }
     }
 
@@ -108,7 +119,9 @@ public class ObjectiveManager : MonoBehaviour
         {
             collectSuppliesTask.state = TaskState.ObjectiveCompleted;
             activeTasks.Remove(collectSuppliesTask);
+            cleanLevelUI.gameObject.SetActive(true);
             hasCleaningSupplies = true;
+            firsttaskcomplete = true;
             StartAllTasks();
             return;
         }
@@ -154,12 +167,12 @@ public class ObjectiveManager : MonoBehaviour
 
     private void AddToLists(Task task)
     {
-        if(task.isActiveTask && !activeTasks.Contains(task))
+        if (task.isActiveTask && !activeTasks.Contains(task))
         {
             activeTasks.Add(task);
         }
 
-        if(task.isCleaningTask && !cleaningTasks.Contains(task))
+        if (task.isCleaningTask && !cleaningTasks.Contains(task))
         {
             cleaningTasks.Add(task);
         }
