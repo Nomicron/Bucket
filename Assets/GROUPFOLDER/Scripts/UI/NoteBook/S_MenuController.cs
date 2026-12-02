@@ -130,7 +130,7 @@ public class MenuController : MonoBehaviour
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
         }
-        Debug.Log($"AFTER: timeScale={Time.timeScale}, lock={Cursor.lockState}");
+
 
     }
     private void LateUpdate()
