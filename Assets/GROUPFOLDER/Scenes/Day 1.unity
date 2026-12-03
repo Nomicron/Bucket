@@ -1806,11 +1806,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.4629998
@@ -2827,11 +2827,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5707526
@@ -10475,11 +10475,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.3399997
@@ -16867,7 +16867,7 @@ GameObject:
   - component: {fileID: 447839113}
   m_Layer: 0
   m_Name: SoundController
-  m_TagString: Untagged
+  m_TagString: SoundController
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20650,11 +20650,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.9000006
@@ -22018,11 +22018,11 @@ PrefabInstance:
     - target: {fileID: 4386417421431169323, guid: 8bb6f5ce24e18a1458acd63005d14fbd, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4386417421431169323, guid: 8bb6f5ce24e18a1458acd63005d14fbd, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23822,6 +23822,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1678500579}
     m_Modifications:
+    - target: {fileID: 5319842594927031564, guid: f4edb802a43f7ad4abade311b2cc97dc, type: 3}
+      propertyPath: m_Volume
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 6156333400709621230, guid: f4edb802a43f7ad4abade311b2cc97dc, type: 3}
       propertyPath: m_Name
       value: gramophone_2.0
@@ -24396,6 +24400,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 726714372861361590, guid: cb9b791a7f6f2904bb0b16da06dcffe0, type: 3}
+      propertyPath: m_ClearFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 726714372861361590, guid: cb9b791a7f6f2904bb0b16da06dcffe0, type: 3}
+      propertyPath: m_BackGroundColor.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 726714372861361590, guid: cb9b791a7f6f2904bb0b16da06dcffe0, type: 3}
+      propertyPath: m_BackGroundColor.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 726714372861361590, guid: cb9b791a7f6f2904bb0b16da06dcffe0, type: 3}
+      propertyPath: m_BackGroundColor.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1581418616955147592, guid: cb9b791a7f6f2904bb0b16da06dcffe0, type: 3}
       propertyPath: hasMop
       value: 0
@@ -28397,11 +28417,11 @@ PrefabInstance:
     - target: {fileID: 4386417421431169323, guid: 8bb6f5ce24e18a1458acd63005d14fbd, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4386417421431169323, guid: 8bb6f5ce24e18a1458acd63005d14fbd, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -42570,11 +42590,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.212
@@ -44304,11 +44324,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.187458
@@ -46304,11 +46324,11 @@ PrefabInstance:
     - target: {fileID: 5525418030253762001, guid: 0c22d77d3ce8b714c8891ac0f237c28d, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 5525418030253762001, guid: 0c22d77d3ce8b714c8891ac0f237c28d, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -49590,7 +49610,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
@@ -54867,6 +54887,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2953434609327875412, guid: 633406015f776604caf57f551a3269a7, type: 3}
+      propertyPath: m_TagString
+      value: CleaningMode
+      objectReference: {fileID: 0}
     - target: {fileID: 4537947775044872816, guid: 633406015f776604caf57f551a3269a7, type: 3}
       propertyPath: player
       value: 
@@ -56605,11 +56629,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.009999999
@@ -59534,11 +59558,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.2394476
@@ -61715,11 +61739,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.4429998
@@ -62300,11 +62324,11 @@ PrefabInstance:
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 4672270541250168648, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.009999999
@@ -64344,11 +64368,11 @@ PrefabInstance:
     - target: {fileID: 3559363326508466123, guid: 1573c423030bcef4dbca3edee612e04e, type: 3}
       propertyPath: playerCamera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 641522073}
     - target: {fileID: 3559363326508466123, guid: 1573c423030bcef4dbca3edee612e04e, type: 3}
       propertyPath: rayController
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2077969082}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
