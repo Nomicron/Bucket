@@ -41,6 +41,7 @@ public class S_Notification : MonoBehaviour
     {
         notificationText.text = GetMessage(type);
         timer = duration;
+        S_AudioManager.Instance.PlaySfxClip(2);
     }
 
     string GetMessage(NotificationChange type) 
