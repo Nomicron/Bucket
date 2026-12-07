@@ -14,6 +14,25 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!243 &-3798820922925304820
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ambience
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: f0b76b2712d9f254cb43be957cec0156
+  m_Children: []
+  m_Volume: 02a185504d8534c4289c663d092ea9d4
+  m_Pitch: 89903fd5d25a89f439b2890f0a27eed3
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 4632913112174747865}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!241 &24100000
 AudioMixerController:
   m_ObjectHideFlags: 0
@@ -35,6 +54,7 @@ AudioMixerController:
     - 5dc5ed65c0acec345891fcf85f00a169
     - 95afa190035fd2144b1b0d201bcf552d
     - 2a7a9aa384861254fa5aeba87f60f36b
+    - f0b76b2712d9f254cb43be957cec0156
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -50,6 +70,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: 8458650622622309630}
   - {fileID: 6794248691383229066}
+  - {fileID: -3798820922925304820}
   m_Volume: c6ec119339810f84b808228c2c1113e4
   m_Pitch: 7bcb0bc3e65878047b04e38b4005139b
   m_Send: 00000000000000000000000000000000
@@ -83,9 +104,24 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 75012400c6fd3694bbbaca48d5482d2e
   m_FloatValues:
+    02a185504d8534c4289c663d092ea9d4: -7.732802
     96d72134a0a78d24ca5fe41a56c02e18: -5.988441
     c4ec5a6598cdd2c41bd11eb45b27ef52: 8.329524
   m_TransitionOverrides: {}
+--- !u!244 &4632913112174747865
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: d31b9ff6e20580e44a37d18502c6dbba
+  m_EffectName: Attenuation
+  m_MixLevel: 8dd98bb44d68d1a4ca2223e5fdabcc61
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &4987591938115744876
 AudioMixerEffectController:
   m_ObjectHideFlags: 3

@@ -77,6 +77,9 @@ public class MenuController : MonoBehaviour
     void OpenNoteBook()
     {
         S_UIManager.Instance.ShowUI(false);
+        S_UIManager.Instance.ShowNotification(false);
+        S_UIManager.Instance.isNotebookVisable = true;
+
         notebookOpen = true;
 
         menuCanvas.SetActive(true);
@@ -88,6 +91,7 @@ public class MenuController : MonoBehaviour
     void CloseNoteBook()
     {
         S_UIManager.Instance.ShowUI(true);
+        S_UIManager.Instance.isNotebookVisable = false;
         notebookOpen = false;
 
         menuCanvas.SetActive(false);
@@ -98,7 +102,7 @@ public class MenuController : MonoBehaviour
 
     void OpenTutorial()
     {
-        S_UIManager.Instance.ShowUI(false);
+        S_UIManager.Instance.ShowUI(false);        
         tutorialOpen = true;
 
         tutorialGUI.SetActive(true);

@@ -17,6 +17,7 @@ public class Stain : ObjectiveMechanics
     public void Clean()
     {
         currentStage++;
+        S_AudioManager.Instance.PlaySfxClip(4);
 
         if (currentStage >= cleaningStages.Length)
         {

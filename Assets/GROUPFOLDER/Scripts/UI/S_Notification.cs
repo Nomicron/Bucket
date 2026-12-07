@@ -42,6 +42,12 @@ public class S_Notification : MonoBehaviour
         notificationText.text = GetMessage(type);
         timer = duration;
         S_AudioManager.Instance.PlaySfxClip(2);
+        if (!S_UIManager.Instance.isNotebookVisable)
+        {
+            S_UIManager.Instance.ShowNotification(true);
+        }
+
+        S_UIManager.Instance.DisplayNotificationTab(type);
     }
 
     string GetMessage(NotificationChange type) 
@@ -49,13 +55,13 @@ public class S_Notification : MonoBehaviour
         switch (type) 
         {
             case NotificationChange.Trust:
-                return "Trust has changed";
+                    return "Trust has changed";
             case NotificationChange.Connection:
-                return "Connection made!";
+                    return "Connection made!";
             case NotificationChange.NoConnection:
                 return "Connection no bueno!";
             case NotificationChange.Clue:
-                return "You got mail!";
+                    return "You got mail!";
             default:
                 return "Nothing";
         }

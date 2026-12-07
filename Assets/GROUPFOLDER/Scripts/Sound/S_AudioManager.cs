@@ -7,10 +7,12 @@ public class S_AudioManager : MonoBehaviour
     [Header("Audio Clips")]
     [SerializeField] private AudioClip[] sfxClip;
     [SerializeField] private AudioClip[] musicClip;
+    [SerializeField] private AudioClip[] ambienceClip;
 
     [Header("Audio Sources")]
     [SerializeField] private AudioSource sfxAudioSource;
     [SerializeField] private AudioSource musicAudioSource;
+    [SerializeField] private AudioSource ambienceAudioSource;
 
     private void Awake()
     {
@@ -59,6 +61,21 @@ public class S_AudioManager : MonoBehaviour
         }
         musicAudioSource.clip = musicClip[value];
         musicAudioSource.Play();
+    }
+    public void PlayAmbienceClip(int value)
+    {
+        if (value < 0 || value >= ambienceClip.Length)
+        {
+            ambienceAudioSource.Pause();
+            return;
+        }
+        ambienceAudioSource.clip = ambienceClip[value];
+        ambienceAudioSource.Play();
+    }
+
+    public void PauseAmbienceClip()
+    {
+        ambienceAudioSource.Pause();
     }
 
     public void ChangeSfxVolume(float value)
