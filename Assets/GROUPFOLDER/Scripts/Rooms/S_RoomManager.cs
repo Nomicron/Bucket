@@ -29,6 +29,8 @@ public class roomManager : MonoBehaviour
 
         Debug.Log("Player entered room: " + room.roomName);
         cleanLevelUI.UpdateUI(room.cleanLevel, room);
+
+        S_AudioManager.Instance.PauseAmbienceClip(); // temportary
     }
 
     public void ExitRoom(roomScript room)
@@ -44,6 +46,7 @@ public class roomManager : MonoBehaviour
         {
             currentRoom = outside;
             cleanLevelUI.UpdateUI(currentRoom.cleanLevel, currentRoom);
+                S_AudioManager.Instance.PlayAmbienceClip(0);
         }
     }
 

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class S_UIManager : MonoBehaviour
@@ -7,7 +8,14 @@ public class S_UIManager : MonoBehaviour
     [Header("Gameplay UI")]
     [SerializeField] private GameObject questUI;
     [SerializeField] private GameObject cleanLevelUI;
+    [SerializeField] private GameObject noteBookNotification;
+    public bool isNotebookVisable = false;
 
+    [Header("Notification Tabs")]
+    [SerializeField] private GameObject overviewNotification;
+    [SerializeField] private GameObject trustNotification;
+    [SerializeField] private GameObject characterNotification;
+    [SerializeField] private GameObject connectionNotification;
 
     private void Awake()
     {
@@ -18,12 +26,63 @@ public class S_UIManager : MonoBehaviour
         }
 
         Instance = this;
+        ShowNotification(false);
+        overviewNotification.gameObject.SetActive(false);
+        trustNotification.gameObject.SetActive(false);
+        characterNotification.gameObject.SetActive(false);
+        connectionNotification.gameObject.SetActive(false);
     }
 
     public void ShowUI(bool show)
     {
         questUI.gameObject.SetActive(show);
         cleanLevelUI.gameObject.SetActive(show);
+    }
+
+    public void ShowNotification(bool show)
+    {
+        noteBookNotification.gameObject.SetActive(show);
+        isNotebookVisable = show;
+    }
+
+    public void DisplayNotificationTab(NotificationChange type)
+    {
+        switch (type)
+        {             case NotificationChange.NoConnection:                
+                break;
+            case NotificationChange.Trust:
+                trustNotification.gameObject.SetActive(true);
+                break;
+            case NotificationChange.Connection:
+                characterNotification.gameObject.SetActive(true);
+                connectionNotification.gameObject.SetActive(false);
+                break;
+            case NotificationChange.Clue:
+                //characterNotification.gameObject.SetActive(true);
+                connectionNotification.gameObject.SetActive(true);
+                break;
+        }
+    }
+    public void ShowNotificationTab(int tabnumber, bool show)
+    {
+        switch (tabnumber)
+        {
+            case 0:
+                overviewNotification.gameObject.SetActive(show);
+                break;
+            case 1:
+                trustNotification.gameObject.SetActive(show);
+                break;
+            case 2:
+                characterNotification.gameObject.SetActive(show);
+                break;
+            case 3:
+                connectionNotification.gameObject.SetActive(show);
+                break;
+            default:
+                Debug.LogWarning("Invalid tab number: " + tabnumber);
+                break;
+        }
     }
 
 }

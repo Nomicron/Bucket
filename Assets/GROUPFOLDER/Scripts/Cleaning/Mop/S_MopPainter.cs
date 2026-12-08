@@ -131,6 +131,7 @@ public class MopPainter : ObjectiveMechanics
             {
                 SpawnBubbles(hitPoint);
                 bubbleTimer = bubbleInterval;
+                S_AudioManager.Instance.PlaySfxClip(5);
             }
 
             float cleanPercentage =

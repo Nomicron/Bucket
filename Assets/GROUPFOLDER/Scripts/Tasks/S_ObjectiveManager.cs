@@ -26,6 +26,8 @@ public class ObjectiveManager : MonoBehaviour
 
     public bool firsttaskcomplete = false;
 
+    private HashSet<string> completedQuestObjectives = new HashSet<string>(); // Used to check if an objective has already been completed
+
     private void Awake()
     {
         if (Instance == null) Instance = this;
@@ -82,13 +84,24 @@ public class ObjectiveManager : MonoBehaviour
         {
             quest.state = QuestState.InProgress;
             activeQuests.Add(quest);
-            questUI.UpdateUI();
+
+            // Check if the objective was already completed.
+            if (completedQuestObjectives.Contains(quest.id))
+            {
+                Debug.Log($"Quest '{quest.title}' was already completed!");
+
+                CompleteQuest(quest.id);
+            }
+            else
+                questUI.UpdateUI();
             // Debug.Log($"Accepted Quest: {quest.title}");
         }
     }
 
     public void CompleteQuest(string questId)
     {
+        completedQuestObjectives.Add(questId);
+
         Quest q = activeQuests.Find(x => x.id == questId);
         if (q != null && q.state == QuestState.InProgress)
         {

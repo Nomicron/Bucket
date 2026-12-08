@@ -55,10 +55,12 @@ public class PageFlipper : MonoBehaviour
     public void Next() 
     {
         pageNumber++;
+        S_AudioManager.Instance.PlaySfxClip(0);
     }
     public void Prev() 
     {
         pageNumber--;
+        S_AudioManager.Instance.PlaySfxClip(1);
     }
 
     private void SetActivePage() 

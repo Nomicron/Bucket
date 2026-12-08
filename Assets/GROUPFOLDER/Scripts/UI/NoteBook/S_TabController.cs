@@ -14,6 +14,7 @@ public class TabController : MonoBehaviour
     {
         ActivateTab(startTab);
         started = true;
+        
     }
 
     // Update is called once per frame
@@ -23,7 +24,9 @@ public class TabController : MonoBehaviour
         {
             bool selected = i == tabNumber;
             pages[i].SetActive(selected);
-            tabImages[i].color = selected ? Color.white : Color.grey;
+            tabImages[i].color = selected ? Color.white : Color.grey;           
         }
+        S_AudioManager.Instance.PlaySfxClip(0);
+        S_UIManager.Instance.ShowNotificationTab(tabNumber, false);
     }
 }
