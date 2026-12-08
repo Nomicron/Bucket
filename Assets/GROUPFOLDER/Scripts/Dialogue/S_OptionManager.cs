@@ -2,11 +2,13 @@ using JetBrains.Annotations;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections.Generic;
 
 public class OptionManagerScript : MonoBehaviour
 {
     public GameObject optionButton;
     public Transform optionParent;
+    private HashSet<DialogueOption> pickedOptions = new HashSet<DialogueOption>();
 
     public void ShowOptions(DialogueOption[] options) 
     {
@@ -24,11 +26,19 @@ public class OptionManagerScript : MonoBehaviour
 
             Button button = buttonObject.GetComponent<Button>();
             button.onClick.AddListener(() => SelectOption(option));
+
+            if (pickedOptions.Contains(option)) 
+            {
+                button.image.color = Color.grey;
+                buttonText.alpha = 0.5f;
+            }
         }
     }
 
     void SelectOption(DialogueOption option) 
     {
+        pickedOptions.Add(option);
+
         //DialogueScript dialogueScript = FindFirstObjectByType<DialogueScript>();
 
         //dialogueScript.StartNewDialogue(option.nextDialogue);

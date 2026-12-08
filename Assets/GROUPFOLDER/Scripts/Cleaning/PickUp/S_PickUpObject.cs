@@ -244,6 +244,7 @@ public class PickUpObject : ObjectiveMechanics
     private void SnapToZone(PlacementZone zone)
     {
         isPlaced = true;
+        gameObject.tag = "Untagged";
         TogglePlayerCollisions(ignore: false);
         transform.position = zone.SnapPoint.position;
         transform.rotation = zone.SnapPoint.rotation;
