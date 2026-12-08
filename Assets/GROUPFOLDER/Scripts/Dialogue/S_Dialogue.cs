@@ -15,6 +15,7 @@ public class DialogueScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public GameObject DialogueCanvas;
+    public GameObject skipText;
     public Camera playerCamera;
 
     bool startedDialogue = false;
@@ -104,6 +105,7 @@ public class DialogueScript : MonoBehaviour
 
     IEnumerator SlowPrint(DialogueData dialogue)
     {
+        skipText.SetActive(true);
         yield return new WaitUntil(() => !Mouse.current.leftButton.isPressed);
         for (int i = 0; i < dialogue.lines.Length; i++)
         {
@@ -111,9 +113,9 @@ public class DialogueScript : MonoBehaviour
             ////Prints every line in the scriptable dialogue data object attatched to the character
             //foreach (string line in dialogue.lines)
             //{
-                //Clears text after every line
-                CharDialogue.text = "";
-                bool skippedLine = false;
+            //Clears text after every line
+            CharDialogue.text = "";
+            bool skippedLine = false;
 
                 //Prints letter by letter
                 foreach (char c in line)
@@ -149,19 +151,25 @@ public class DialogueScript : MonoBehaviour
                     }
                 }
 
-                CharDialogue.text = line;
-            if(dialogue.statementSummeries != null && i < dialogue.statementSummeries.Length && !string.IsNullOrWhiteSpace(dialogue.statementSummeries[i])) 
+            CharDialogue.text = line;
+
+            if (i == dialogue.lines.Length - 1) 
+            {
+                skipText.SetActive(false);
+            }
+
+            if (dialogue.statementSummeries != null && i < dialogue.statementSummeries.Length && !string.IsNullOrWhiteSpace(dialogue.statementSummeries[i])) 
             {
                 currentCharacter.AddStatement(dialogue.statementSummeries[i]);
             }
 
-                //checks if the mouse is pressed first to ensure no line is skipped
-                yield return new WaitUntil(() => !Mouse.current.leftButton.isPressed);
+            //checks if the mouse is pressed first to ensure no line is skipped
+            yield return new WaitUntil(() => !Mouse.current.leftButton.isPressed);
 
-                //then checks to make sure its pressed this frame
-                yield return new WaitUntil(() => Mouse.current.leftButton.wasPressedThisFrame);
+            //then checks to make sure its pressed this frame
+            yield return new WaitUntil(() => Mouse.current.leftButton.wasPressedThisFrame);
 
-                yield return null;
+            yield return null;
             //}
         }
 
