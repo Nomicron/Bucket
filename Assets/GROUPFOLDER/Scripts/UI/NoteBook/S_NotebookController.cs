@@ -1,10 +1,9 @@
-using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class MenuController : MonoBehaviour
+public class NotebookController : MonoBehaviour
 {
-    public GameObject menuCanvas;
+    public GameObject notebookCanvas;
     public GameObject UINotebookOpen;
 
     [SerializeField]
@@ -16,7 +15,7 @@ public class MenuController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
-        menuCanvas.SetActive(false);
+        notebookCanvas.SetActive(false);
         UINotebookOpen.SetActive(false);
         tutorialGUI.SetActive(false);
     }
@@ -82,7 +81,7 @@ public class MenuController : MonoBehaviour
 
         notebookOpen = true;
 
-        menuCanvas.SetActive(true);
+        notebookCanvas.SetActive(true);
         UINotebookOpen.SetActive(true);
 
         UpdatePause();
@@ -94,7 +93,7 @@ public class MenuController : MonoBehaviour
         S_UIManager.Instance.isNotebookVisable = false;
         notebookOpen = false;
 
-        menuCanvas.SetActive(false);
+        notebookCanvas.SetActive(false);
         UINotebookOpen.SetActive(false);
 
         UpdatePause();
@@ -127,12 +126,14 @@ public class MenuController : MonoBehaviour
             PauseController.SetPause(true);
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
+            Time.timeScale = 0;
         }
         else 
         {
             PauseController.SetPause(false);
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
+            Time.timeScale = 0;
         }
 
 

@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.Rendering;
 
 public class PauseController : MonoBehaviour
 {
@@ -17,5 +16,16 @@ public class PauseController : MonoBehaviour
         Debug.Log($"Is paused = {pause}");
         //questText.ShowText(!pause);
         //cleanLevelText.ShowText(!pause);
+    }
+
+    public void ExitToMainMenu() 
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Menu");
+    }
+
+    public void ExitToDesktop() 
+    {
+        Debug.Log("Exit Clicked");
+        Application.Quit();
     }
 }
