@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class S_AudioManager : MonoBehaviour
@@ -76,6 +77,11 @@ public class S_AudioManager : MonoBehaviour
     public void PauseAmbienceClip()
     {
         ambienceAudioSource.Pause();
+    }
+
+    public void PauseMusicClip()
+    {
+        musicAudioSource.Pause();
     }
 
     public void ChangeSfxVolume(float value)

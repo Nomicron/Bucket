@@ -122,6 +122,7 @@ public class PickUpObject : ObjectiveMechanics
                 if (KeyInventoryManager.Instance != null)
                 {
                     KeyInventoryManager.Instance.AddKey(itemID);
+                    S_AudioManager.Instance.PlaySfxClip(8);
                 }
                 Destroy(gameObject);
             }

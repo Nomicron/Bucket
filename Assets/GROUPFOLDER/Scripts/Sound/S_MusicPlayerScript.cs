@@ -21,19 +21,15 @@ public class musicPlayerScript : ObjectiveMechanics
 
     void ToggleMusic()
     {
-         GameObject soundController = GameObject.FindGameObjectWithTag("SoundController");
-         AudioSource backgroundMusic = soundController.GetComponent<AudioSource>();
-
-        if (soundController == null || backgroundMusic == null)
-            return;
+        
         
         if (audioSource.isPlaying)
         {
             audioSource.Pause();
             musicDisk.StopPlaying();
-            if (soundController != null)
+            if (S_AudioManager.Instance != null)
             {
-                backgroundMusic.Play();
+                S_AudioManager.Instance.PlayMusicClip(0);
             }
         }
         else
@@ -42,9 +38,9 @@ public class musicPlayerScript : ObjectiveMechanics
             musicDisk.StartPlaying();
             musicCrank.StartPlaying();
             Finish();
-            if (soundController != null)
+            if (S_AudioManager.Instance != null)
             {
-                backgroundMusic.Pause();
+                S_AudioManager.Instance.PauseMusicClip();
             }
         }
     }

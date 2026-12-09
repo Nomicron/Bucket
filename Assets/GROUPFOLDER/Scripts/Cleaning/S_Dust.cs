@@ -48,6 +48,7 @@ public class dustScript : ObjectiveMechanics
 
     void ExplodeIntoDust()
     {
+        S_AudioManager.Instance.PlaySfxClip(9);
         destroyed = true;
 
         // Disable the object's visible mesh
