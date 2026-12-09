@@ -126,14 +126,14 @@ public class NotebookController : MonoBehaviour
             PauseController.SetPause(true);
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
-            Time.timeScale = 0;
+            //Time.timeScale = 0;
         }
         else 
         {
             PauseController.SetPause(false);
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
-            Time.timeScale = 0;
+            //Time.timeScale = 0;
         }
 
 

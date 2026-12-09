@@ -13,7 +13,7 @@ public class PauseController : MonoBehaviour
     public static void SetPause(bool pause) 
     {
         IsGamePaused = pause;
-        Debug.Log($"Is paused = {pause}");
+        //Debug.Log($"Is paused = {pause}");
         //questText.ShowText(!pause);
         //cleanLevelText.ShowText(!pause);
     }
