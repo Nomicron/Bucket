@@ -12,7 +12,7 @@ public class S_EvidenceEntry : MonoBehaviour
     [SerializeField]
     Button button;
     [SerializeField]
-    Color normalColor = new Color(1, 1, 1, 0.05f);
+    Color normalColor = new Color(1, 0.85f, 0.3f, 0.5f);
     [SerializeField]
     Color selectedColor = new Color(1, 0.85f, 0.3f, 0.5f);
 
