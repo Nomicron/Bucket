@@ -39416,6 +39416,17 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5.191567, y: 11.552033, z: 5.8404593}
   m_Center: {x: -0.0000038146973, y: 0.00000023841856, z: -0.000030517578}
+--- !u!114 &791796975 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8282308000877899908, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dd9299dba55e1248b43b381b6a98c2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueScript
 --- !u!1001 &793264804
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49967,6 +49978,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1399861676980337159, guid: 0844b18195cbbda4ab337d3085216cf7, type: 3}
   m_PrefabInstance: {fileID: 1007452534}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1014110877 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8494620223234681557, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e24da067398cf9946866c97186ecda10, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClosetUIScript
 --- !u!1001 &1015320330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75953,7 +75975,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 417676348208289999, guid: c84edea360eeab94d82c85a661268406, type: 3}
       propertyPath: sfxClip.Array.size
-      value: 10
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 417676348208289999, guid: c84edea360eeab94d82c85a661268406, type: 3}
       propertyPath: 'sfxClip.Array.data[8]'
@@ -75963,6 +75985,10 @@ PrefabInstance:
       propertyPath: 'sfxClip.Array.data[9]'
       value: 
       objectReference: {fileID: 8300000, guid: 8548a9441ee96014297ef171c2129c4e, type: 3}
+    - target: {fileID: 417676348208289999, guid: c84edea360eeab94d82c85a661268406, type: 3}
+      propertyPath: 'sfxClip.Array.data[10]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 0c79f9fb60a02df4d807125e838b69a0, type: 3}
     - target: {fileID: 806511359399407882, guid: c84edea360eeab94d82c85a661268406, type: 3}
       propertyPath: m_TagString
       value: Untagged
@@ -77820,6 +77846,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4045031127896535376, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1656066606}
+    - targetCorrespondingSourceObject: {fileID: 4045031127896535376, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1656066608}
   m_SourcePrefab: {fileID: 100100000, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
 --- !u!1 &1656066592 stripped
 GameObject:
@@ -77915,6 +77944,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 19e11bde57ae9dc4da8aaf9a65e9e0a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyInventoryManager
+--- !u!114 &1656066608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1656066592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bb752a9b9290684c99621be24919ace, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::S_EscapeManager
+  notebook: {fileID: 1065754359}
+  dialogue: {fileID: 791796975}
+  closet: {fileID: 1014110877}
+  cleaning: {fileID: 738411343}
 --- !u!1 &1660564876
 GameObject:
   m_ObjectHideFlags: 0

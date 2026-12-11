@@ -7,9 +7,13 @@ public class ClosetUIScript : MonoBehaviour
     public GameObject closet;
     public GameObject UIOpenCloset;
 
+    public bool IsClosetOpen { get; private set; }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        IsClosetOpen = false;
+
         closet.SetActive(false);
         UIOpenCloset.SetActive(false);
     }
@@ -17,25 +21,37 @@ public class ClosetUIScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        OpenCloset();
-    }
-
-    void OpenCloset()
-    {
         if (Keyboard.current.cKey.wasPressedThisFrame)
         {
-            if (!PauseController.IsGamePaused)
+            if (IsClosetOpen)
             {
-                PauseController.SetPause(true);
-                closet.SetActive(true);
-                UIOpenCloset.SetActive(true);
+                CloseCloset();
             }
-            else if (PauseController.IsGamePaused)
+            else if (!PauseController.IsGamePaused)
             {
-                PauseController.SetPause(false);
-                closet.SetActive(false);
-                UIOpenCloset.SetActive(false);
+                OpenCloset();
             }
         }
     }
+
+    public void OpenCloset()
+    {
+        IsClosetOpen = true;
+
+        PauseController.SetPause(true);
+
+        closet.SetActive(true);
+        UIOpenCloset.SetActive(true);
+    }
+
+    public void CloseCloset()
+    {
+        IsClosetOpen = false;
+
+        PauseController.SetPause(false);
+
+        closet.SetActive(false);
+        UIOpenCloset.SetActive(false);
+    }
+
 }

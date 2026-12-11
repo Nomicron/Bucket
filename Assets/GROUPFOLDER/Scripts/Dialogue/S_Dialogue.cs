@@ -18,7 +18,7 @@ public class DialogueScript : MonoBehaviour
     public GameObject skipText;
     public Camera playerCamera;
 
-    bool startedDialogue = false;
+    public bool startedDialogue = false;
     Character currentCharacter;
     public Character CurrentCharacter => currentCharacter;
     public TextMeshProUGUI CharName;
@@ -50,6 +50,7 @@ public class DialogueScript : MonoBehaviour
         {
             RaycastCheck();
         }
+
     }
 
     //checks if player sees a character and presses e on the keyboard to indicate youve started dialogue with them
@@ -184,6 +185,7 @@ public class DialogueScript : MonoBehaviour
 
     public void EndDialogue() 
     {
+        StopAllCoroutines();
         S_UIManager.Instance.ShowUI(true);
         //end the dialogue
         startedDialogue = false;
@@ -197,5 +199,9 @@ public class DialogueScript : MonoBehaviour
         PauseController.SetPause(false);
         
         CharDialogue.text = "";
+
+        
     }
+
+
 }

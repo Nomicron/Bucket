@@ -26,7 +26,11 @@ public class TabController : MonoBehaviour
             pages[i].SetActive(selected);
             tabImages[i].color = selected ? Color.white : Color.grey;           
         }
-        S_AudioManager.Instance.PlaySfxClip(0);
+        if (started)
+        {
+            S_AudioManager.Instance.PlaySfxClip(0);
+        }
+
         S_UIManager.Instance.ShowNotificationTab(tabNumber, false);
     }
 }

@@ -116,7 +116,7 @@ public class S_ConnectionsPage : MonoBehaviour
         if (found) 
         {
             S_Notification.Instance.ShowNotification(NotificationChange.Connection);
-            S_AudioManager.Instance.PlaySfxClip(7);
+            S_AudioManager.Instance.PlaySfxClip(2);
         }
         else 
         {

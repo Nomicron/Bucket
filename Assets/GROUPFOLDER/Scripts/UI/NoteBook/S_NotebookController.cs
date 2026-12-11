@@ -5,12 +5,16 @@ public class NotebookController : MonoBehaviour
 {
     public GameObject notebookCanvas;
     public GameObject UINotebookOpen;
+    public DialogueScript dialogueScript;
 
     [SerializeField]
     GameObject tutorialGUI;
 
     bool notebookOpen = false;
     bool tutorialOpen = false;
+
+    public bool IsNotebookOpen => notebookOpen;
+    public bool IsTutorialOpen => tutorialOpen;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -28,7 +32,7 @@ public class NotebookController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        EscapeKey();
+        //EscapeKey();
         ActivateTutorial();
     }
 
@@ -73,7 +77,7 @@ public class NotebookController : MonoBehaviour
         }
     }
 
-    void OpenNoteBook()
+    public void OpenNoteBook()
     {
         S_UIManager.Instance.ShowUI(false);
         S_UIManager.Instance.ShowNotification(false);
@@ -87,7 +91,7 @@ public class NotebookController : MonoBehaviour
         UpdatePause();
     }
 
-    void CloseNoteBook()
+    public void CloseNoteBook()
     {
         S_UIManager.Instance.ShowUI(true);
         S_UIManager.Instance.isNotebookVisable = false;
@@ -99,7 +103,7 @@ public class NotebookController : MonoBehaviour
         UpdatePause();
     }
 
-    void OpenTutorial()
+    public void OpenTutorial()
     {
         S_UIManager.Instance.ShowUI(false);        
         tutorialOpen = true;

@@ -121,7 +121,7 @@ public class Cleaning : MonoBehaviour
         }
     }
 
-    void ExitCleaningMode()
+    public void ExitCleaningMode()
     {
         if (currentMopPainter != null)
         {
