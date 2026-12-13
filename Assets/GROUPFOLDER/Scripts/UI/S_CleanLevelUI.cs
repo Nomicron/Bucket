@@ -12,10 +12,10 @@ public class S_CleanLevelUI : MonoBehaviour
     [SerializeField] private Gradient cleanGradient;
     [SerializeField] private float maxCleanAmount = 100f;
 
-    /*public void ShowText(bool status)
+    public void ShowBar(bool status)
     {
-        cleanLevelUI.gameObject.SetActive(status);
-        }*/
+        //cleanLevelUI.gameObject.SetActive(status);
+    }
 
     // Update is called once per frame
    public void UpdateUI(float cleanLevel, roomScript room)
