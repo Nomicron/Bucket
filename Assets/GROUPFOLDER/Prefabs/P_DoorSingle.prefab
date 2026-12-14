@@ -28,9 +28,9 @@ Transform:
   m_GameObject: {fileID: 309933683689847189}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.007, y: 0.017794471, z: 0}
-  m_LocalScale: {x: 1.3142656, y: 4.1379256, z: 0.1406436}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: -0.007, y: 0.017794, z: 0}
+  m_LocalScale: {x: 1.3142656, y: 5.0615826, z: 0.1406436}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 241635318686603942}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -111,7 +111,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.0100000035, y: 0.009999996, z: 0.010000003}
+  m_Size: {x: 0.0100000035, y: 0.01, z: 0.02}
   m_Center: {x: 0, y: -0.000000001862645, z: 0.000000059604645}
 --- !u!1 &2027339362089925630
 GameObject:
@@ -140,8 +140,8 @@ Transform:
   m_GameObject: {fileID: 2027339362089925630}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.007, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0.007, y: 0.0081081, z: 0}
+  m_LocalScale: {x: 0.95, y: 0.413706, z: 0.76}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 144181512907582131}
@@ -208,7 +208,7 @@ GameObject:
   - component: {fileID: 6816527606260239077}
   m_Layer: 0
   m_Name: P_DoorSingle
-  m_TagString: Openable
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -221,10 +221,10 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5874996750586867143}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -0.875, y: -0.82699996, z: 1.615}
-  m_LocalScale: {x: 95.258224, y: 48.636158, z: 49.876556}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 100, y: 100, z: 100}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 241635318686603942}
   m_Father: {fileID: 0}
