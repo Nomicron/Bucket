@@ -48,7 +48,7 @@ public class S_UIManager : MonoBehaviour
     public void DisplayNotificationTab(NotificationChange type)
     {
         switch (type)
-        {             case NotificationChange.NoConnection:                
+        {             case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
                 trustNotification.gameObject.SetActive(true);

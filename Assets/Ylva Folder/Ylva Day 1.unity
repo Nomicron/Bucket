@@ -101397,6 +101397,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   notebookCanvas: {fileID: 0}
   UINotebookOpen: {fileID: 5516094973566979055}
+  dialogueScript: {fileID: 0}
   tutorialGUI: {fileID: 3490847374118564005}
 --- !u!1001 &5061425877151861436
 PrefabInstance:
@@ -111725,6 +111726,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: OverViewPage
       objectReference: {fileID: 0}
+    - target: {fileID: 2303003238977344373, guid: 02bbb465d32d6164cb1a36fbe0990f97, type: 3}
+      propertyPath: m_Name
+      value: Page1
+      objectReference: {fileID: 0}
     - target: {fileID: 5044308155456004552, guid: 02bbb465d32d6164cb1a36fbe0990f97, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -111804,6 +111809,10 @@ PrefabInstance:
     - target: {fileID: 5044308155456004552, guid: 02bbb465d32d6164cb1a36fbe0990f97, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5785877295186099812, guid: 02bbb465d32d6164cb1a36fbe0990f97, type: 3}
+      propertyPath: m_Name
+      value: Page2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -112864,6 +112873,7 @@ MonoBehaviour:
   DialogueCanvas: {fileID: 684578752111444603}
   skipText: {fileID: 0}
   playerCamera: {fileID: 641522073}
+  startedDialogue: 0
   CharName: {fileID: 5170372631732854610}
   CharImage: {fileID: 823251075137282227}
   CharDialogue: {fileID: 8980971825621039006}
