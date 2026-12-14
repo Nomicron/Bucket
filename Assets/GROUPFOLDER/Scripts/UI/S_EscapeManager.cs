@@ -10,6 +10,7 @@ public class S_EscapeManager : MonoBehaviour
     [SerializeField] private DialogueScript dialogue;
     [SerializeField] private ClosetUIScript closet;
     [SerializeField] private Cleaning cleaning;
+    [SerializeField] private S_SafeScript safe;
 
     private void Awake()
     {
@@ -35,6 +36,11 @@ public class S_EscapeManager : MonoBehaviour
 
     public void HandleEscape()
     {
+        if (safe.isActive)
+        {
+            safe.Activate(false);
+            return;
+        }
         if (CleaningModeController.InCleaningMode)
         {
             cleaning.ExitCleaningMode();

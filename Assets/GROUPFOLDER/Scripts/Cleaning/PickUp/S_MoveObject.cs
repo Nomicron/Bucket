@@ -32,7 +32,7 @@ public class MoveObject : MonoBehaviour
     Vector3 targetPos;
 
     bool isMoved = false;
-    bool isMoving = false;
+    public bool isMoving = false;
 
     //Door
     [SerializeField]
@@ -43,7 +43,7 @@ public class MoveObject : MonoBehaviour
     bool isDoor = false;
     bool isOpen = false;
     [SerializeField]
-    bool isLocked = true;
+    public bool isLocked = true;
 
 
     Quaternion closedRotation;
@@ -162,7 +162,7 @@ public class MoveObject : MonoBehaviour
         isMoving = false;
     }
 
-    private IEnumerator DoorRoutine()
+    public IEnumerator DoorRoutine()
     {
         isMoving = true;
         rb.isKinematic = true;

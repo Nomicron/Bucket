@@ -1,3 +1,5 @@
+using NUnit.Framework;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -6,18 +8,36 @@ using UnityEngine.UI;
 public enum SelectedWheel { first, second, third, fourth }
 public class S_SafeScript : MonoBehaviour
 {
-    [SerializeField] private CombinationWheel firstCombination;
-    [SerializeField] private CombinationWheel secondCombination;  
-    [SerializeField] private CombinationWheel thirdCombination;
-    [SerializeField] private CombinationWheel fourthCombination;
+    [SerializeField] private GameObject SafeUI;
 
-    private CombinationWheel currentCombination;
+    [SerializeField] private S_CombinationWheel firstCombination;
+    [SerializeField] private S_CombinationWheel secondCombination;  
+    [SerializeField] private S_CombinationWheel thirdCombination;
+    [SerializeField] private S_CombinationWheel fourthCombination;
+
+    [SerializeField] private MoveObject moveObject;
+
+    private S_CombinationWheel currentCombination;
     private SelectedWheel selectedWheel;
+
+    private List<S_CombinationWheel> combinationList = new List<S_CombinationWheel>();
+
+    [SerializeField] private List<int> correctCombination;
+
+    public bool isActive = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        combinationList.Clear();
+        combinationList.Add(firstCombination);
+        combinationList.Add(secondCombination);
+        combinationList.Add(thirdCombination);
+        combinationList.Add(fourthCombination);
+
         currentCombination = firstCombination;
         selectedWheel = SelectedWheel.first;
+        SafeUI.SetActive(false);
     }
 
     // Update is called once per frame
@@ -38,13 +58,21 @@ public class S_SafeScript : MonoBehaviour
         }
         else if (Keyboard.current.aKey.wasPressedThisFrame)
         {
+            currentCombination.selectImage.SetActive(false);
             selectedWheel--;
             WheelSelection();
+            currentCombination.selectImage.SetActive(true);
         }
         else if (Keyboard.current.dKey.wasPressedThisFrame)
         {
+            currentCombination.selectImage.SetActive(false);
             selectedWheel++;
             WheelSelection();
+            currentCombination.selectImage.SetActive(true);
+        }
+        else if (Keyboard.current.enterKey.wasPressedThisFrame)
+        {
+            TryCombination();
         }
     }
     private void WheelSelection()
@@ -73,27 +101,26 @@ public class S_SafeScript : MonoBehaviour
         else if (selectedWheel < SelectedWheel.first) 
         { selectedWheel = SelectedWheel.first; }
     }
-}
-public class CombinationWheel
-{
-    public int value = 0;
-    public Image image;
-    public TextMeshPro UItext;
+    private void TryCombination()
+    {
+        if (combinationList[0].value != correctCombination[0])
+            return;
+        if (combinationList[1].value != correctCombination[1])
+            return; 
+        if (combinationList[2].value != correctCombination[2])
+            return; 
+        if (combinationList[3].value != correctCombination[3])
+            return;
 
-    public void IncrementValue(int input)
-    {
-        value += input;
-        if(value < 0)
-        {
-            value = 9;
-        }
-        else if (value > 9)
-        {
-            value = 0;
-        }
+        Activate(false);
+        Debug.Log($"Correct combination is {correctCombination}");
+        moveObject.isLocked = false;
+        moveObject.DoorRoutine();
     }
-    public void UpdateValue()
+    public void Activate(bool active)
     {
-        UItext.text = value.ToString();
+        PauseController.SetPause(active);
+        SafeUI.SetActive(active);
+        isActive = active;
     }
 }
