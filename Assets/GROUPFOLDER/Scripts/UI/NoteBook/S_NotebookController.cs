@@ -80,7 +80,7 @@ public class NotebookController : MonoBehaviour
     public void OpenNoteBook()
     {
         S_UIManager.Instance.ShowUI(false);
-        S_UIManager.Instance.ShowNotification(false);
+        S_UIManager.Instance.ShowNotebookNotification(false);
         S_UIManager.Instance.isNotebookVisable = true;
 
         notebookOpen = true;
