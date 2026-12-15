@@ -1,11 +1,14 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class S_ComicController : MonoBehaviour
 {
     private AsyncOperation nextScene;
     private GameObject ui;
     private GameObject game;
+    public TMP_Text text;
+    public float speed = 1f;
 
     [SerializeField] private string dayName;
 
@@ -25,6 +28,8 @@ public class S_ComicController : MonoBehaviour
 
     void Update()
     {
+        text.alpha = Mathf.PingPong(Time.time * speed, 1f);
+
         if (Input.GetKeyDown(KeyCode.E) && nextScene != null)
         {
             if (ui != null) ui.SetActive(true);
