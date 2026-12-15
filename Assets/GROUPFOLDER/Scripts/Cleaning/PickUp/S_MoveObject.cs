@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 public class MoveObject : MonoBehaviour
 {
     [SerializeField]
-    string requireKeyID;
+    public string requireKeyID;
 
     public enum SlideAxis
     {
@@ -123,7 +123,7 @@ public class MoveObject : MonoBehaviour
     
     }
 
-    void CheckHasKey() 
+    public void CheckHasKey() 
     {
         if(isDoor && isLocked) 
         {
