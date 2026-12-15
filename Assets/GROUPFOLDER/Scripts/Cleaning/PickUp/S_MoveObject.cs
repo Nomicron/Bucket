@@ -130,12 +130,24 @@ public class MoveObject : MonoBehaviour
             if (KeyInventoryManager.Instance != null && KeyInventoryManager.Instance.HasKey(requireKeyID)) 
             {
                 isLocked = false;
+                SetChildTag("Locked", "Unlocked");
                 Debug.Log($"Door unlocked using key: {requireKeyID}");
             }
             else 
             {
                 Debug.Log("You dont have the key for this door");
                 return;
+            }
+        }
+    }
+
+    void SetChildTag(string fromTag, string toTag) 
+    {
+        foreach (Transform child in GetComponentInChildren<Transform>(true)) 
+        {
+            if (child != transform && child.CompareTag(fromTag)) 
+            {
+                child.gameObject.tag = toTag;
             }
         }
     }
