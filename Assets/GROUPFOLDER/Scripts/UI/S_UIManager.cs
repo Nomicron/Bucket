@@ -70,6 +70,7 @@ public class S_UIManager : MonoBehaviour
                 break;
             case NotificationChange.Clue:
                 connectionNotification.SetActive(true);
+                characterNotification.SetActive(true);
                 break;
             case NotificationChange.Evidence:
                 connectionNotification.gameObject.SetActive(true);
