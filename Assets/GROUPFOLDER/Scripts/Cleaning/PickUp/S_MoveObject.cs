@@ -32,7 +32,7 @@ public class MoveObject : MonoBehaviour
     Vector3 targetPos;
 
     bool isMoved = false;
-    bool isMoving = false;
+    public bool isMoving = false;
 
     //Door
     [SerializeField]
@@ -43,7 +43,7 @@ public class MoveObject : MonoBehaviour
     bool isDoor = false;
     bool isOpen = false;
     [SerializeField]
-    bool isLocked = true;
+    public bool isLocked = true;
 
 
     Quaternion closedRotation;
@@ -130,12 +130,24 @@ public class MoveObject : MonoBehaviour
             if (KeyInventoryManager.Instance != null && KeyInventoryManager.Instance.HasKey(requireKeyID)) 
             {
                 isLocked = false;
+                SetChildTag("Locked", "Unlocked");
                 Debug.Log($"Door unlocked using key: {requireKeyID}");
             }
             else 
             {
                 Debug.Log("You dont have the key for this door");
                 return;
+            }
+        }
+    }
+
+    void SetChildTag(string fromTag, string toTag) 
+    {
+        foreach (Transform child in GetComponentInChildren<Transform>(true)) 
+        {
+            if (child != transform && child.CompareTag(fromTag)) 
+            {
+                child.gameObject.tag = toTag;
             }
         }
     }
@@ -162,7 +174,7 @@ public class MoveObject : MonoBehaviour
         isMoving = false;
     }
 
-    private IEnumerator DoorRoutine()
+    public IEnumerator DoorRoutine()
     {
         isMoving = true;
         rb.isKinematic = true;

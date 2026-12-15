@@ -14,14 +14,16 @@ public class S_CharacterNotes : MonoBehaviour
 
     public void Refresh() 
     {
-        string clueList = "";
+        //string clueList = "";
 
-        foreach (string clue in character.clues) 
-        {
-            clueList += "- " + clue + "\n";
-        }
+        //foreach (string clue in character.clues) 
+        //{
+        //    clueList += "- " + clue + "\n";
+        //}
 
-        characterDescription.text = character.description + "\n\n" + clueList;
+
+
+        characterDescription.text = character.description + "\n" + string.Join("\n", character.statements) /*+ clueList*/;
 
         if(connectedText != null) 
         {

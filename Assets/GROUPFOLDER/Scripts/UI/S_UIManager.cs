@@ -9,11 +9,13 @@ public class S_UIManager : MonoBehaviour
     [SerializeField] private GameObject questUI;
     [SerializeField] private GameObject cleanLevelUI;
     [SerializeField] private GameObject noteBookNotification;
+    [SerializeField] private GameObject closetNotification;
     public bool isNotebookVisable = false;
+    public bool isClosetVisable = false;
 
     [Header("Notification Tabs")]
     [SerializeField] private GameObject overviewNotification;
-    [SerializeField] private GameObject trustNotification;
+    [SerializeField] private GameObject documentNotification;
     [SerializeField] private GameObject characterNotification;
     [SerializeField] private GameObject connectionNotification;
 
@@ -26,9 +28,9 @@ public class S_UIManager : MonoBehaviour
         }
 
         Instance = this;
-        ShowNotification(false);
+        ShowNotebookNotification(false);
         overviewNotification.gameObject.SetActive(false);
-        trustNotification.gameObject.SetActive(false);
+        documentNotification.gameObject.SetActive(false);
         characterNotification.gameObject.SetActive(false);
         connectionNotification.gameObject.SetActive(false);
     }
@@ -39,27 +41,39 @@ public class S_UIManager : MonoBehaviour
         cleanLevelUI.gameObject.SetActive(show);
     }
 
-    public void ShowNotification(bool show)
+    public void ShowNotebookNotification(bool show)
     {
         noteBookNotification.gameObject.SetActive(show);
         isNotebookVisable = show;
     }
 
+    public void ShowClosetNotification(bool show)
+    {
+        closetNotification.gameObject.SetActive(show);
+        isClosetVisable = show;
+    }
+
     public void DisplayNotificationTab(NotificationChange type)
     {
         switch (type)
-        {             case NotificationChange.NoConnection:                
+        {             case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
-                trustNotification.gameObject.SetActive(true);
+                characterNotification.gameObject.SetActive(true);
                 break;
             case NotificationChange.Connection:
                 characterNotification.gameObject.SetActive(true);
                 connectionNotification.gameObject.SetActive(false);
                 break;
             case NotificationChange.Clue:
-                //characterNotification.gameObject.SetActive(true);
+                characterNotification.gameObject.SetActive(true);
                 connectionNotification.gameObject.SetActive(true);
+                break;
+            case NotificationChange.Evidence:
+                connectionNotification.gameObject.SetActive(true);
+                break;
+            case NotificationChange.Document:
+                documentNotification.gameObject.SetActive(true);
                 break;
         }
     }
@@ -71,7 +85,7 @@ public class S_UIManager : MonoBehaviour
                 overviewNotification.gameObject.SetActive(show);
                 break;
             case 1:
-                trustNotification.gameObject.SetActive(show);
+                documentNotification.gameObject.SetActive(show);
                 break;
             case 2:
                 characterNotification.gameObject.SetActive(show);
