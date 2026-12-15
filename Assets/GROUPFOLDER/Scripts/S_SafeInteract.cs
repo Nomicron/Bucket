@@ -4,6 +4,7 @@ public class S_SafeInteract : MonoBehaviour
 {  
     [SerializeField] private S_SafeScript SafeUI;
     [SerializeField] private float maxDist = 3f;
+    [SerializeField] private MoveObject moveObject;
 
     private Rigidbody rb;
 
@@ -17,10 +18,12 @@ public class S_SafeInteract : MonoBehaviour
     void OnMouseDown()
     {
         float dist = Vector3.Distance(Camera.main.transform.position, transform.position);
-        if (dist <= maxDist)
-        {          
+        if (dist <= maxDist && moveObject.isLocked)
+        {
             SafeUI.Activate(true);
-            
+
         }
+        else
+            return;
     }
 }

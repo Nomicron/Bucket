@@ -115,7 +115,7 @@ public class S_SafeScript : MonoBehaviour
         Activate(false);
         Debug.Log($"Correct combination is {correctCombination}");
         moveObject.isLocked = false;
-        moveObject.DoorRoutine();
+        StartCoroutine(moveObject.DoorRoutine());
     }
     public void Activate(bool active)
     {

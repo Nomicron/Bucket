@@ -288,6 +288,7 @@ GameObject:
   - component: {fileID: 5055166055272804216}
   - component: {fileID: 4391475933314784965}
   - component: {fileID: 6831879928474225687}
+  - component: {fileID: 7092085432186860860}
   m_Layer: 0
   m_Name: door
   m_TagString: Untagged
@@ -377,10 +378,26 @@ MonoBehaviour:
   maxDist: 3
   slideDistance: 1
   slideSpeed: 1
+  isMoving: 0
   openAngle: 90
   openSpeed: 2
   isDoor: 1
   isLocked: 0
+--- !u!114 &7092085432186860860
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4416251646723182658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c99129747b71a9840afe46a22c7ee36f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  SafeUI: {fileID: 0}
+  maxDist: 3
+  moveObject: {fileID: 0}
 --- !u!1 &4736565530011532401
 GameObject:
   m_ObjectHideFlags: 0
