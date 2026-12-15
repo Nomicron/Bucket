@@ -372,7 +372,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6821dc639f0955644ab2dab93155a3c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveObject
-  requireKeyID: 
+  requireKeyID: 1234
   slideDir: 0
   doorRotation: 0
   maxDist: 3
@@ -382,7 +382,7 @@ MonoBehaviour:
   openAngle: 90
   openSpeed: 2
   isDoor: 1
-  isLocked: 0
+  isLocked: 1
 --- !u!114 &7092085432186860860
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -397,7 +397,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   SafeUI: {fileID: 0}
   maxDist: 3
-  moveObject: {fileID: 0}
+  moveObject: {fileID: 6831879928474225687}
 --- !u!1 &4736565530011532401
 GameObject:
   m_ObjectHideFlags: 0
