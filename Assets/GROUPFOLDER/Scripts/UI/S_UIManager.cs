@@ -29,7 +29,7 @@ public class S_UIManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject); // Remove this line ONLY if S_UIManager is on a child object
 
-        ShowNotebookNotebookNotification(false);
+        ShowNotebookNotification(false);
         overviewNotification.SetActive(false);
         documentNotification.SetActive(false);
         documentNotification.SetActive(false);
