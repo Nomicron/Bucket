@@ -29,9 +29,9 @@ public class S_UIManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject); // Remove this line ONLY if S_UIManager is on a child object
 
-        ShowNotification(false);
+        ShowNotebookNotification(false);
         overviewNotification.SetActive(false);
-        trustNotification.SetActive(false);
+        documentNotification.SetActive(false);
         characterNotification.SetActive(false);
         connectionNotification.SetActive(false);
     }
@@ -61,7 +61,7 @@ public class S_UIManager : MonoBehaviour
             case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
-                trustNotification.SetActive(true);
+                documentNotification.SetActive(true);
                 break;
             case NotificationChange.Connection:
                 characterNotification.SetActive(true);
@@ -87,7 +87,7 @@ public class S_UIManager : MonoBehaviour
                 overviewNotification.SetActive(show);
                 break;
             case 1:
-                trustNotification.SetActive(show);
+                documentNotification.SetActive(show);
                 break;
             case 2:
                 characterNotification.SetActive(show);
