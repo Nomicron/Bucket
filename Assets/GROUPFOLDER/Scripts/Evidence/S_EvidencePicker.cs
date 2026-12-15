@@ -27,7 +27,16 @@ public class S_EvidencePicker : MonoBehaviour
 
             if (!string.IsNullOrEmpty(evidence.evidenceText) && S_Notification.Instance != null)
             {
+                if (evidence.isDocument)
+                {
+                    S_Notification.Instance.ShowNotification(NotificationChange.Document);
+                    Debug.Log("Document notification shown for: " + evidence.evidenceName);
+                }
+                else
+                { 
                 S_Notification.Instance.ShowNotification(NotificationChange.Evidence);
+                }
+
                 S_AudioManager.Instance.PlaySfxClip(8);
             }
 

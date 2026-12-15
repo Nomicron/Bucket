@@ -4,7 +4,7 @@ using UnityEngine;
 
 public enum NotificationChange
 {
-    Trust, Connection, NoConnection, Clue, Evidence
+    Trust, Connection, NoConnection, Clue, Evidence, Document
 }
 
 public class S_Notification : MonoBehaviour
@@ -67,6 +67,8 @@ public class S_Notification : MonoBehaviour
                     return "You got mail!";
             case NotificationChange.Evidence:
                     return "You found something!";
+            case NotificationChange.Document:
+                    return "You found a document!";
             default:
                 return "Nothing";
         }

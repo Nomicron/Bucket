@@ -59,7 +59,7 @@ public class S_UIManager : MonoBehaviour
         {             case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
-                documentNotification.gameObject.SetActive(true);
+                characterNotification.gameObject.SetActive(true);
                 break;
             case NotificationChange.Connection:
                 characterNotification.gameObject.SetActive(true);
@@ -71,6 +71,9 @@ public class S_UIManager : MonoBehaviour
                 break;
             case NotificationChange.Evidence:
                 connectionNotification.gameObject.SetActive(true);
+                break;
+            case NotificationChange.Document:
+                documentNotification.gameObject.SetActive(true);
                 break;
         }
     }
