@@ -108,7 +108,7 @@ public class PickUpObject : ObjectiveMechanics
         {
             return;
         }
-        if (!ObjectiveManager.Instance.hasCleaningSupplies)
+        if (!ObjectiveManager.Instance.hasCleaningSupplies && !isKey)
         {
             Debug.Log("Can't clean without supplies!");
             return;

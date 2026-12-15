@@ -30,6 +30,7 @@ public class ClosetUIScript : MonoBehaviour
             else if (!PauseController.IsGamePaused)
             {
                 OpenCloset();
+                S_UIManager.Instance.ShowClosetNotification(false);
             }
         }
     }

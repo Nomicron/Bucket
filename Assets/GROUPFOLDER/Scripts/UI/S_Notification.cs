@@ -4,7 +4,7 @@ using UnityEngine;
 
 public enum NotificationChange
 {
-    Trust, Connection, NoConnection, Clue
+    Trust, Connection, NoConnection, Clue, Evidence, Document
 }
 
 public class S_Notification : MonoBehaviour
@@ -44,9 +44,12 @@ public class S_Notification : MonoBehaviour
         S_AudioManager.Instance.PlaySfxClip(2);
         if (!S_UIManager.Instance.isNotebookVisable)
         {
-            S_UIManager.Instance.ShowNotification(true);
+            S_UIManager.Instance.ShowNotebookNotification(true);
+        }        
+        if (!S_UIManager.Instance.isClosetVisable && type == NotificationChange.Evidence)
+        {
+            S_UIManager.Instance.ShowClosetNotification(true);
         }
-
         S_UIManager.Instance.DisplayNotificationTab(type);
     }
 
@@ -62,6 +65,10 @@ public class S_Notification : MonoBehaviour
                 return "Connection no bueno!";
             case NotificationChange.Clue:
                     return "You got mail!";
+            case NotificationChange.Evidence:
+                    return "You found something!";
+            case NotificationChange.Document:
+                    return "You found a document!";
             default:
                 return "Nothing";
         }

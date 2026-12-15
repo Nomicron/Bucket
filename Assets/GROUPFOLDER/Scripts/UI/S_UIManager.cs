@@ -8,11 +8,13 @@ public class S_UIManager : MonoBehaviour
     [SerializeField] private GameObject questUI;
     [SerializeField] private GameObject cleanLevelUI;
     [SerializeField] private GameObject noteBookNotification;
+    [SerializeField] private GameObject closetNotification;
     public bool isNotebookVisable = false;
+    public bool isClosetVisable = false;
 
     [Header("Notification Tabs")]
     [SerializeField] private GameObject overviewNotification;
-    [SerializeField] private GameObject trustNotification;
+    [SerializeField] private GameObject documentNotification;
     [SerializeField] private GameObject characterNotification;
     [SerializeField] private GameObject connectionNotification;
 
@@ -40,10 +42,16 @@ public class S_UIManager : MonoBehaviour
         cleanLevelUI.SetActive(show);
     }
 
-    public void ShowNotification(bool show)
+    public void ShowNotebookNotification(bool show)
     {
         noteBookNotification.SetActive(show);
         isNotebookVisable = show;
+    }
+
+    public void ShowClosetNotification(bool show)
+    {
+        closetNotification.gameObject.SetActive(show);
+        isClosetVisable = show;
     }
 
     public void DisplayNotificationTab(NotificationChange type)
@@ -61,6 +69,12 @@ public class S_UIManager : MonoBehaviour
                 break;
             case NotificationChange.Clue:
                 connectionNotification.SetActive(true);
+                break;
+            case NotificationChange.Evidence:
+                connectionNotification.gameObject.SetActive(true);
+                break;
+            case NotificationChange.Document:
+                documentNotification.gameObject.SetActive(true);
                 break;
         }
     }

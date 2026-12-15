@@ -8464,6 +8464,10 @@ PrefabInstance:
       propertyPath: cleanLevelUI
       value: 
       objectReference: {fileID: 639616213}
+    - target: {fileID: 5828980474444127069, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: documentNotification
+      value: 
+      objectReference: {fileID: 1112454403}
     - target: {fileID: 5853408340385011909, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_fontAsset
       value: 
@@ -9091,6 +9095,10 @@ PrefabInstance:
     - target: {fileID: 8036746879664094860, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 196
+      objectReference: {fileID: 0}
+    - target: {fileID: 8136584237989044361, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: m_Name
+      value: D_NotificationIcon
       objectReference: {fileID: 0}
     - target: {fileID: 8150755224348726510, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_IsActive
@@ -13763,6 +13771,7 @@ MonoBehaviour:
   description: Nasty bloody wrench.
   image: {fileID: 1887560366}
   evidenceText: What
+  isDocument: 0
 --- !u!65 &237336154
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -27404,7 +27413,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6831879928474225687, guid: d67518a88e3f8f6459e238a720d59225, type: 3}
       propertyPath: requireKeyID
-      value: CEO_Key
+      value: 1234
       objectReference: {fileID: 0}
     - target: {fileID: 7092085432186860860, guid: d67518a88e3f8f6459e238a720d59225, type: 3}
       propertyPath: SafeUI
@@ -36985,6 +36994,7 @@ MonoBehaviour:
   description: Freshly baked cupcakes
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!1001 &744098048
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -47098,6 +47108,7 @@ MonoBehaviour:
   description: Lounge Key
   image: {fileID: 815549959}
   evidenceText: 
+  isDocument: 0
 --- !u!1 &954564797
 GameObject:
   m_ObjectHideFlags: 0
@@ -52652,6 +52663,7 @@ MonoBehaviour:
 '
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!1001 &1073167216
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -54230,6 +54242,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4999291925916317149, guid: 025a2621f63ba5a41be2baab05eace08, type: 3}
   m_PrefabInstance: {fileID: 1110873557}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1112454403 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8136584237989044361, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1112933181
 PrefabInstance:
@@ -62599,6 +62616,7 @@ MonoBehaviour:
   description: Feeling lucky?
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!4 &1324750440 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: ae31bf0417fcb7da79db7480d3232363, type: 3}
@@ -65607,6 +65625,7 @@ MonoBehaviour:
   description: A beutiful potrait of the CEOs wife
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!114 &1410458101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68191,10 +68210,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a62ab94e72a833c448c0f9c8dfe276c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Evidence
-  evidenceName: 
+  evidenceName: Scrambled Note
   description: 
   image: {fileID: 1712199644}
-  evidenceText: 
+  evidenceText: A note
+  isDocument: 1
 --- !u!1001 &1458574591
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75636,6 +75656,7 @@ MonoBehaviour:
   description: 'Broken clock '
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!1 &1628083230
 GameObject:
   m_ObjectHideFlags: 0
@@ -79840,6 +79861,7 @@ MonoBehaviour:
   description: Barrel with potatoes
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!114 &1714728144
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79889,6 +79911,7 @@ MonoBehaviour:
   description: Cool painting
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!1001 &1716175622
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -80254,6 +80277,7 @@ MonoBehaviour:
   description: Nice Boat
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!1 &1731845142 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3728618397904662368, guid: 9a74ed30bded34e4496dd023ddea703c, type: 3}
@@ -84215,6 +84239,7 @@ MonoBehaviour:
   description: Barrel of flour
   image: {fileID: 0}
   evidenceText: 
+  isDocument: 0
 --- !u!114 &1844336811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85014,6 +85039,7 @@ MonoBehaviour:
   description: 
   image: {fileID: 1450035753}
   evidenceText: Who would leave a tie in the cargo room
+  isDocument: 0
 --- !u!1001 &1870382845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -99095,6 +99121,7 @@ MonoBehaviour:
   description: A bloody knife
   image: {fileID: 446620364}
   evidenceText: A bloody kitchen knife
+  isDocument: 0
 --- !u!65 &2140697559
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -99899,6 +99926,14 @@ PrefabInstance:
       propertyPath: image
       value: 
       objectReference: {fileID: 207572612}
+    - target: {fileID: 6525177348603235771, guid: 1c88ac9dc3e73174495db06bb14a2721, type: 3}
+      propertyPath: isDocument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525177348603235771, guid: 1c88ac9dc3e73174495db06bb14a2721, type: 3}
+      propertyPath: evidenceText
+      value: A letter
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
