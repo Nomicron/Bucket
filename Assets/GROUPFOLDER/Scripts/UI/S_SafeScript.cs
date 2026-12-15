@@ -124,11 +124,13 @@ public class S_SafeScript : MonoBehaviour
             return;
         }
 
-        Activate(false);
-        Debug.Log($"Correct combination is {correctCombination}");
-        moveObject.isLocked = false;
+        
+        KeyInventoryManager.Instance.AddKey(moveObject.requireKeyID);
+        moveObject.CheckHasKey();
+        //moveObject.isLocked = false;
         StartCoroutine(moveObject.DoorRoutine());
         S_AudioManager.Instance.PlaySfxClip(7);
+        Activate(false);    
     }
     public void Activate(bool active)
     {
