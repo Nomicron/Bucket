@@ -104,18 +104,31 @@ public class S_SafeScript : MonoBehaviour
     private void TryCombination()
     {
         if (combinationList[0].value != correctCombination[0])
+        {
+            S_AudioManager.Instance.PlaySfxClip(6);
             return;
+        }
         if (combinationList[1].value != correctCombination[1])
-            return; 
-        if (combinationList[2].value != correctCombination[2])
-            return; 
-        if (combinationList[3].value != correctCombination[3])
+        {
+            S_AudioManager.Instance.PlaySfxClip(6);
             return;
+        }
+        if (combinationList[2].value != correctCombination[2])
+        {
+            S_AudioManager.Instance.PlaySfxClip(6);
+            return;
+        }
+        if (combinationList[3].value != correctCombination[3])
+        {
+            S_AudioManager.Instance.PlaySfxClip(6);
+            return;
+        }
 
         Activate(false);
         Debug.Log($"Correct combination is {correctCombination}");
         moveObject.isLocked = false;
         StartCoroutine(moveObject.DoorRoutine());
+        S_AudioManager.Instance.PlaySfxClip(7);
     }
     public void Activate(bool active)
     {
