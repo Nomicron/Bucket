@@ -123,6 +123,16 @@ public class CursorScript : MonoBehaviour
                     
                 return;
             }
+            else if (hit.collider.CompareTag("Locked")) 
+            {
+                currentTexture = textures[10];
+                return;
+            }
+            else if (hit.collider.CompareTag("Unlocked")) 
+            {
+                currentTexture = textures[11];
+                return;
+            }
         }
 
         currentTexture = null;

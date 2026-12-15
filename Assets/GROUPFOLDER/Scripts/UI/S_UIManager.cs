@@ -1,4 +1,3 @@
-using System.Collections;
 using UnityEngine;
 
 public class S_UIManager : MonoBehaviour
@@ -28,22 +27,24 @@ public class S_UIManager : MonoBehaviour
         }
 
         Instance = this;
-        ShowNotebookNotification(false);
-        overviewNotification.gameObject.SetActive(false);
-        documentNotification.gameObject.SetActive(false);
-        characterNotification.gameObject.SetActive(false);
-        connectionNotification.gameObject.SetActive(false);
+        DontDestroyOnLoad(gameObject); // Remove this line ONLY if S_UIManager is on a child object
+
+        ShowNotification(false);
+        overviewNotification.SetActive(false);
+        trustNotification.SetActive(false);
+        characterNotification.SetActive(false);
+        connectionNotification.SetActive(false);
     }
 
     public void ShowUI(bool show)
     {
-        questUI.gameObject.SetActive(show);
-        cleanLevelUI.gameObject.SetActive(show);
+        questUI.SetActive(show);
+        cleanLevelUI.SetActive(show);
     }
 
     public void ShowNotebookNotification(bool show)
     {
-        noteBookNotification.gameObject.SetActive(show);
+        noteBookNotification.SetActive(show);
         isNotebookVisable = show;
     }
 
@@ -56,18 +57,18 @@ public class S_UIManager : MonoBehaviour
     public void DisplayNotificationTab(NotificationChange type)
     {
         switch (type)
-        {             case NotificationChange.NoConnection:
+        {
+            case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
-                characterNotification.gameObject.SetActive(true);
+                trustNotification.SetActive(true);
                 break;
             case NotificationChange.Connection:
-                characterNotification.gameObject.SetActive(true);
-                connectionNotification.gameObject.SetActive(false);
+                characterNotification.SetActive(true);
+                connectionNotification.SetActive(false);
                 break;
             case NotificationChange.Clue:
-                characterNotification.gameObject.SetActive(true);
-                connectionNotification.gameObject.SetActive(true);
+                connectionNotification.SetActive(true);
                 break;
             case NotificationChange.Evidence:
                 connectionNotification.gameObject.SetActive(true);
@@ -77,26 +78,26 @@ public class S_UIManager : MonoBehaviour
                 break;
         }
     }
+
     public void ShowNotificationTab(int tabnumber, bool show)
     {
         switch (tabnumber)
         {
             case 0:
-                overviewNotification.gameObject.SetActive(show);
+                overviewNotification.SetActive(show);
                 break;
             case 1:
-                documentNotification.gameObject.SetActive(show);
+                trustNotification.SetActive(show);
                 break;
             case 2:
-                characterNotification.gameObject.SetActive(show);
+                characterNotification.SetActive(show);
                 break;
             case 3:
-                connectionNotification.gameObject.SetActive(show);
+                connectionNotification.SetActive(show);
                 break;
             default:
                 Debug.LogWarning("Invalid tab number: " + tabnumber);
                 break;
         }
     }
-
 }

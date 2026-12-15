@@ -1817,7 +1817,7 @@ GameObject:
   - component: {fileID: 52474182}
   - component: {fileID: 52474181}
   m_Layer: 5
-  m_Name: KnieDesc
+  m_Name: CodeDesc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -39411,6 +39411,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 309933683689847189, guid: 644c165479973d8bab18208b82c101bf, type: 3}
+      propertyPath: m_TagString
+      value: Locked
+      objectReference: {fileID: 0}
+    - target: {fileID: 2027339362089925630, guid: 644c165479973d8bab18208b82c101bf, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
+      objectReference: {fileID: 0}
     - target: {fileID: 4504877834985139867, guid: 644c165479973d8bab18208b82c101bf, type: 3}
       propertyPath: m_Size.z
       value: 0.03
@@ -76885,6 +76893,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4045031127896535376, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1656066608}
+    - targetCorrespondingSourceObject: {fileID: 4045031127896535376, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1656066609}
   m_SourcePrefab: {fileID: 100100000, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
 --- !u!1 &1656066592 stripped
 GameObject:
@@ -76938,6 +76949,8 @@ MonoBehaviour:
   - {fileID: 2800000, guid: ed99de779a468fd46b3b560f037625a1, type: 3}
   - {fileID: 2800000, guid: c1540c0de89ee2448bfe51a66dc04d60, type: 3}
   - {fileID: 2800000, guid: 297c933dca254ba41b862357082a6276, type: 3}
+  - {fileID: 2800000, guid: 0795d3b34e864c440ba9e1c2c941bce2, type: 3}
+  - {fileID: 2800000, guid: 9fdfc3ffd37c3b24c8fa1aceeae6fb5b, type: 3}
   hotspot: {x: 0, y: 0}
   rayController: {fileID: 2077969082}
 --- !u!114 &1656066602
@@ -76997,6 +77010,18 @@ MonoBehaviour:
   closet: {fileID: 1115766721}
   cleaning: {fileID: 738411343}
   safe: {fileID: 166440018}
+--- !u!114 &1656066609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1656066592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abee6a3015a01b8e1ab16a98a818bd2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeepAlive
 --- !u!1 &1660564876
 GameObject:
   m_ObjectHideFlags: 0
