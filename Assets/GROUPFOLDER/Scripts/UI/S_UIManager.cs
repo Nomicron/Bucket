@@ -15,7 +15,7 @@ public class S_UIManager : MonoBehaviour
 
     [Header("Notification Tabs")]
     [SerializeField] private GameObject overviewNotification;
-    [SerializeField] private GameObject trustNotification;
+    [SerializeField] private GameObject documentNotification;
     [SerializeField] private GameObject characterNotification;
     [SerializeField] private GameObject connectionNotification;
 
@@ -30,7 +30,7 @@ public class S_UIManager : MonoBehaviour
         Instance = this;
         ShowNotebookNotification(false);
         overviewNotification.gameObject.SetActive(false);
-        trustNotification.gameObject.SetActive(false);
+        documentNotification.gameObject.SetActive(false);
         characterNotification.gameObject.SetActive(false);
         connectionNotification.gameObject.SetActive(false);
     }
@@ -59,7 +59,7 @@ public class S_UIManager : MonoBehaviour
         {             case NotificationChange.NoConnection:
                 break;
             case NotificationChange.Trust:
-                trustNotification.gameObject.SetActive(true);
+                documentNotification.gameObject.SetActive(true);
                 break;
             case NotificationChange.Connection:
                 characterNotification.gameObject.SetActive(true);
@@ -82,7 +82,7 @@ public class S_UIManager : MonoBehaviour
                 overviewNotification.gameObject.SetActive(show);
                 break;
             case 1:
-                trustNotification.gameObject.SetActive(show);
+                documentNotification.gameObject.SetActive(show);
                 break;
             case 2:
                 characterNotification.gameObject.SetActive(show);
