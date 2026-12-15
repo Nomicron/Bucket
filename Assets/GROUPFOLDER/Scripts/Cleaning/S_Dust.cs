@@ -31,7 +31,7 @@ public class dustScript : ObjectiveMechanics
 
             if (!ObjectiveManager.Instance.hasCleaningSupplies)
             {
-                Debug.Log("Can't clean without supplies!");
+                //Debug.Log("Can't clean without supplies!");
                 return;
             }
 

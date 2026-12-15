@@ -61,10 +61,10 @@ public class OptionManagerScript : MonoBehaviour
             }
         }
 
-        if (option.givesClue) 
-        {
-            dialogueScript.CurrentCharacter.AddClue(option.clueText);
-        }
+        //if (option.givesClue) 
+        //{
+        //    dialogueScript.CurrentCharacter.AddClue(option.clueText);
+        //}
         if (dialogueScript.CurrentCharacter.CurrentTrust <= 50)
         {
             dialogueScript.StartNewDialogue(option.nextDialogueStandard);
