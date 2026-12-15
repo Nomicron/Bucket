@@ -1,28 +1,22 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using System.Collections;
 
 public class S_ComicController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private AsyncOperation nextScene;
+
     void Start()
     {
-        // Start the countdown timer when the comic starts
-        StartCoroutine(WaitAndSwitchScene());
+        // Start preloading in the background as soon as the comic starts
+        nextScene = SceneManager.LoadSceneAsync("Day 1");
+        nextScene.allowSceneActivation = false;
     }
 
-    // Update is called once per frame
     void Update()
     {
-
-    }
-
-    IEnumerator WaitAndSwitchScene()
-    {
-        // Wait for 5 seconds
-        yield return new WaitForSeconds(5f);
-
-        // Switch to the Day1 scene
-        SceneManager.LoadScene("Day 1");
+        if (Input.GetKeyDown(KeyCode.E) && nextScene != null)
+        {
+            nextScene.allowSceneActivation = true;
+        }
     }
 }
