@@ -1059,6 +1059,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6259164345956079010, guid: 986e35532624aa4459b49701cd359253, type: 3}
   m_PrefabInstance: {fileID: 27170025}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &29473502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 29473504}
+  - component: {fileID: 29473503}
+  m_Layer: 0
+  m_Name: DONT DELETE THIS (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &29473503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29473502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abee6a3015a01b8e1ab16a98a818bd2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::S_KeepAlive
+--- !u!4 &29473504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 29473502}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &30961020
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5606,7 +5650,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ae43e0e5061635fabe303141afa8e0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClickObjective
-  player: {fileID: 0}
+  player: {fileID: 738411351}
   maxDistance: 3
 --- !u!65 &139080111
 BoxCollider:
@@ -50556,7 +50600,7 @@ PrefabInstance:
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: roomManager
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1987122253}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: cleanLevelUI
       value: 
@@ -70061,13 +70105,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1628083231}
+  - component: {fileID: 1628083232}
   m_Layer: 0
-  m_Name: 
+  m_Name: DONT DELETE THIS
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1628083231
 Transform:
   m_ObjectHideFlags: 0
@@ -70083,6 +70128,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1628083232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628083230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abee6a3015a01b8e1ab16a98a818bd2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::S_KeepAlive
 --- !u!1001 &1630137648
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -84454,6 +84511,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6960442258266847967, guid: d0d154e05a7e21946a185a7b82be7095, type: 3}
   m_PrefabInstance: {fileID: 1982705690}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1987122253 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3296827199376970099, guid: 5a706094a6331014cb31b9ab53d72db5, type: 3}
+  m_PrefabInstance: {fileID: 1656066591}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda4f33f61612cf4685691ec1e1e1f90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::roomManager
 --- !u!1001 &1988240080
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -94935,3 +95003,4 @@ SceneRoots:
   - {fileID: 1425104225}
   - {fileID: 1795469507}
   - {fileID: 608378094}
+  - {fileID: 29473504}
