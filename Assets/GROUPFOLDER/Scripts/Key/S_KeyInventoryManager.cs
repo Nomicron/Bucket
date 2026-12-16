@@ -6,6 +6,7 @@ public class KeyInventoryManager : MonoBehaviour
     public static KeyInventoryManager Instance;
 
     // Keeps track of keys only allowing one copy of it
+    [SaveAcrossScenes]
     HashSet<string> collectedKeys = new HashSet<string>();
 
     void Awake()

@@ -1,26 +1,19 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
+// Debug hotkeys for jumping between scenes.
+// No longer uses DontDestroyOnLoad: each Day scene keeps its own Player,
+// GameController and P_NewUI, and SceneStateBridge carries the progress over.
 public class S_KeepAlive : MonoBehaviour
 {
-    private static S_KeepAlive instance;
-
-    void Awake()
-    {
-        if (instance != null) { Destroy(gameObject); return; }
-        instance = this;
-        DontDestroyOnLoad(gameObject);
-    }
-
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.F1))
         {
-            SceneManager.LoadScene("Comic1");
+            SceneStateBridge.LoadScene("Comic1");
         }
         else if (Input.GetKeyDown(KeyCode.F2))
         {
-            SceneManager.LoadScene("Comic2");
+            SceneStateBridge.LoadScene("Comic2");
         }
     }
 }
