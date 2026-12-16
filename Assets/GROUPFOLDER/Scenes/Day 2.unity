@@ -7192,6 +7192,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1929520622193851504, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: targetNPC
+      value: 
+      objectReference: {fileID: 1515097761}
     - target: {fileID: 1969053195934836881, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: mop
       value: 
@@ -7432,6 +7436,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7651391414363973091, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: targetNPC
+      value: 
+      objectReference: {fileID: 1731845143}
     - target: {fileID: 7894950473288488661, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -7476,6 +7484,10 @@ PrefabInstance:
       propertyPath: rayController
       value: 
       objectReference: {fileID: 2077969082}
+    - target: {fileID: 8294733930044951196, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: targetNPC
+      value: 
+      objectReference: {fileID: 986136046}
     - target: {fileID: 8356556268989698086, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -28642,11 +28654,11 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1401064599}
     m_Modifications:
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.026347924
+      value: 0.026347922
       objectReference: {fileID: 0}
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalScale.y
@@ -28658,15 +28670,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.367
+      value: -3.3317657
       objectReference: {fileID: 0}
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.021
+      value: 0.37811112
       objectReference: {fileID: 0}
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 9.135
+      value: 2.772637
       objectReference: {fileID: 0}
     - target: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -28743,6 +28755,11 @@ MonoBehaviour:
   objectiveMechanics: {fileID: 637606575}
   id: Stain_DiningRoom
   type: 0
+--- !u!4 &637606577 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5820355444537962589, guid: 91a59aa49abc38d489c1045a4d32241d, type: 3}
+  m_PrefabInstance: {fileID: 637606573}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &638406980
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -60454,6 +60471,7 @@ Transform:
   - {fileID: 144672683}
   - {fileID: 808976561}
   - {fileID: 226877317}
+  - {fileID: 637606577}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1402261502
@@ -94811,7 +94829,6 @@ SceneRoots:
   - {fileID: 428588125}
   - {fileID: 514198632}
   - {fileID: 1401064599}
-  - {fileID: 637606573}
   - {fileID: 2015808635}
   - {fileID: 197994279}
   - {fileID: 1678621754}
