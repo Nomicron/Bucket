@@ -17,9 +17,9 @@ GameObject:
   - component: {fileID: 2460205999250996713}
   - component: {fileID: -5863848905524985424}
   - component: {fileID: 5287435739880944082}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: P_Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110,7 +110,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ff81312c71a692459ba63bcfca96146, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
-  movementSpeed: 500
+  movementSpeed: 200
 --- !u!114 &1581418616955147592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125,9 +125,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cleaning
   playerCamera: {fileID: 726714372861361590}
   lookScript: {fileID: 2460205999250996713}
-  cleaningRange: 2
+  cleaningRange: 5
   scrubThreshold: 1000
-  rayController: {fileID: 0}
+  rayController: {fileID: -5863848905524985424}
   currentMopPainter: {fileID: 0}
   hasMop: 0
 --- !u!114 &4416507322818299266
@@ -157,7 +157,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Look
   head: {fileID: 99338523918041833}
-  mouseSensitivity: 50
+  mouseSensitivity: 5
   cleaning: {fileID: 1581418616955147592}
   canLook: 1
 --- !u!114 &-5863848905524985424
@@ -173,7 +173,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RayController
   playerCamera: {fileID: 726714372861361590}
-  rayRange: 2
+  rayRange: 4
 --- !u!114 &5287435739880944082
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -199,7 +199,7 @@ GameObject:
   - component: {fileID: 726714372861361590}
   - component: {fileID: 8695251503337538188}
   - component: {fileID: 7339424035989188998}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -215,7 +215,7 @@ Transform:
   m_GameObject: {fileID: 3140415577431197755}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.003, y: 0.061, z: -0.093}
+  m_LocalPosition: {x: 0.008, y: 0.061, z: -0.264}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -337,9 +337,9 @@ GameObject:
   - component: {fileID: 2504136847659747599}
   - component: {fileID: 4217383163734237135}
   - component: {fileID: 3255958032489195919}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Body
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -451,7 +451,7 @@ GameObject:
   - component: {fileID: 7046259469654769734}
   - component: {fileID: 3042568653436423541}
   - component: {fileID: 6561191224733823216}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Head
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -562,7 +562,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7118453951897148601}
   - component: {fileID: 8867873204220682959}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: TempParent
   m_TagString: Untagged
   m_Icon: {fileID: 0}

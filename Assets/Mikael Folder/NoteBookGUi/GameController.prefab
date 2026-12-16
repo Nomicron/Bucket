@@ -10,6 +10,12 @@ GameObject:
   m_Component:
   - component: {fileID: 2111759719093274890}
   - component: {fileID: 988490383758508819}
+  - component: {fileID: 6418236021608385980}
+  - component: {fileID: 1090144468546847471}
+  - component: {fileID: 139826073304848125}
+  - component: {fileID: 3296827199376970099}
+  - component: {fileID: 6906957380509425564}
+  - component: {fileID: 3501588416293782837}
   m_Layer: 0
   m_Name: GameController
   m_TagString: Untagged
@@ -44,3 +50,100 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5b6078fd8fdadd4b913689ea2100b65, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &6418236021608385980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a051db412de2edc46b7a02885664765d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SuspicionController
+  targetNPCs: []
+--- !u!114 &1090144468546847471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b9a916b86c3afe40b0e6858d5a267a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CursorScript
+  textures:
+  - {fileID: 2800000, guid: 7e155b4e75f1d1f44b3689f296a1ba07, type: 3}
+  - {fileID: 2800000, guid: 335f2c9fcfe3b72479d28e1ee6f1a0c6, type: 3}
+  - {fileID: 2800000, guid: 5990287daa392ab40b2dc4915dec08c5, type: 3}
+  - {fileID: 2800000, guid: 8748954fa0719ad4395a89f2c9558adb, type: 3}
+  - {fileID: 2800000, guid: 2f68e62c21cd00840a4a1c043a76b876, type: 3}
+  - {fileID: 2800000, guid: c874c95f18fc64143abdc8bd9071e325, type: 3}
+  - {fileID: 2800000, guid: 9f19314b26db08348bb48263a955458a, type: 3}
+  - {fileID: 2800000, guid: ed99de779a468fd46b3b560f037625a1, type: 3}
+  - {fileID: 2800000, guid: c1540c0de89ee2448bfe51a66dc04d60, type: 3}
+  - {fileID: 2800000, guid: 297c933dca254ba41b862357082a6276, type: 3}
+  - {fileID: 2800000, guid: 0795d3b34e864c440ba9e1c2c941bce2, type: 3}
+  - {fileID: 2800000, guid: 9fdfc3ffd37c3b24c8fa1aceeae6fb5b, type: 3}
+  hotspot: {x: 0, y: 0}
+  rayController: {fileID: 0}
+--- !u!114 &139826073304848125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ed6611c13e76f4498ee36a5852dddbe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialController
+--- !u!114 &3296827199376970099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda4f33f61612cf4685691ec1e1e1f90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::roomManager
+  currentRoom: {fileID: 0}
+  roomList: []
+  cleanLevelUI: {fileID: 0}
+  outside: {fileID: 0}
+--- !u!114 &6906957380509425564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19e11bde57ae9dc4da8aaf9a65e9e0a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeyInventoryManager
+--- !u!114 &3501588416293782837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4045031127896535376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8bb752a9b9290684c99621be24919ace, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::S_EscapeManager
+  notebook: {fileID: 0}
+  dialogue: {fileID: 0}
+  closet: {fileID: 0}
+  cleaning: {fileID: 0}
+  safe: {fileID: 0}
