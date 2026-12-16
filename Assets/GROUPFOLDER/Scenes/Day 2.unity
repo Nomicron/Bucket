@@ -5901,7 +5901,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 815679710487519849, guid: 4023e7469cd7cd646be43ed4bf3ab89b, type: 3}
       propertyPath: id
-      value: Bed_Cabin
+      value: Bed_Cabin4
       objectReference: {fileID: 0}
     - target: {fileID: 1865559672410968718, guid: 4023e7469cd7cd646be43ed4bf3ab89b, type: 3}
       propertyPath: m_Name
@@ -33978,7 +33978,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Name
-      value: CabinsZone
+      value: CabinZone1
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Layer
@@ -34034,6 +34034,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8957925510683455249, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
   m_PrefabInstance: {fileID: 703804764}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &703804766 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 528995161221002071, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
+  m_PrefabInstance: {fileID: 703804764}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b55e1a12b785ce347a8e74b9b77d5163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::roomScript
 --- !u!1 &704094348
 GameObject:
   m_ObjectHideFlags: 0
@@ -37217,7 +37228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Name
-      value: CabinsZone
+      value: CabinZone2
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Layer
@@ -37273,6 +37284,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8957925510683455249, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
   m_PrefabInstance: {fileID: 774203520}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &774203522 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 528995161221002071, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
+  m_PrefabInstance: {fileID: 774203520}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b55e1a12b785ce347a8e74b9b77d5163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::roomScript
 --- !u!1 &775984782
 GameObject:
   m_ObjectHideFlags: 0
@@ -50623,7 +50645,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectiveConnector
   objectiveMechanics: {fileID: 1068277973}
-  id: Cobweb_Lounge
+  id: Cobweb_Cargo2
   type: 0
 --- !u!1001 &1068721822
 PrefabInstance:
@@ -53818,7 +53840,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.size
-      value: 16
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: activeTasks.Array.size
@@ -53870,7 +53892,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[9].id
-      value: Bed_Cabin
+      value: Beds_Cabin1
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: collectSuppliesTask.title
@@ -53882,31 +53904,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[10].id
-      value: Bed_Cabin1
+      value: Bed_Cabin4
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[11].id
-      value: Ashtray_Cabin
+      value: Bed_Cabin2
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[12].id
-      value: Stain_Kitchen
+      value: Ashtray_Cabin
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[13].id
-      value: Mop_Kitchen
+      value: Stain_Kitchen
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[14].id
-      value: Cobweb_Lobby
+      value: Mop_Kitchen
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[15].id
-      value: Stain_DiningRoom
+      value: Cobweb_Cargo1
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[16].id
-      value: Stain_DiningRoom
+      value: Cobweb_Cargo2
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[17].id
@@ -53963,7 +53985,7 @@ PrefabInstance:
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[9].room
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 703804766}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[0].title
       value: 'Mop in cargo area '
@@ -53971,31 +53993,31 @@ PrefabInstance:
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[10].room
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2107804267}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[11].room
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 774203522}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[12].room
       value: 
-      objectReference: {fileID: 499757821}
+      objectReference: {fileID: 774203522}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[13].room
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 499757821}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[14].room
       value: 
-      objectReference: {fileID: 547823677}
+      objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[15].room
       value: 
-      objectReference: {fileID: 1753482699059746132}
+      objectReference: {fileID: 905686508}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[16].room
       value: 
-      objectReference: {fileID: 1753482699059746132}
+      objectReference: {fileID: 905686508}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[17].room
       value: 
@@ -54046,7 +54068,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[9].title
-      value: Make Beds
+      value: Make beds
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[10].title
@@ -54054,27 +54076,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[11].title
-      value: Empty Ashtray
+      value: Make Beds
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[12].title
-      value: Clean stain in kitchen
+      value: Empty Ashtray
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[13].title
-      value: Mop the kitchen floor
+      value: Clean stain in kitchen
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[14].title
-      value: Clean Cobweb in the lobby
+      value: Mop the kitchen floor
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[15].title
-      value: 
+      value: Clean Cobweb in the cargo
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[16].title
-      value: 
+      value: Clean Cobweb in the cargo
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[17].title
@@ -54154,11 +54176,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[11].groupId
-      value: 
+      value: Beds_Cabin
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[12].groupId
-      value: Kitchen
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[13].groupId
@@ -54166,15 +54188,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[14].groupId
-      value: 
+      value: Kitchen
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[15].groupId
-      value: 
+      value: CobwebsCargo
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[16].groupId
-      value: 
+      value: CobwebsCargo
       objectReference: {fileID: 0}
     - target: {fileID: 1198000835850019526, guid: f6d9de4af2df1134596c04e7171325d1, type: 3}
       propertyPath: allTasks.Array.data[17].groupId
@@ -66197,7 +66219,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Name
-      value: CabinsZone
+      value: CabinZone3
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Layer
@@ -80368,6 +80390,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2899523637542568606, guid: 5c25396a7ebb0d648a87507d0540ed94, type: 3}
+      propertyPath: rayController
+      value: 
+      objectReference: {fileID: 2077969082}
     - target: {fileID: 6088993818742189441, guid: 5c25396a7ebb0d648a87507d0540ed94, type: 3}
       propertyPath: m_LocalPosition.x
       value: -10.726
@@ -88556,7 +88582,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectiveConnector
   objectiveMechanics: {fileID: 1979703965}
-  id: Cobweb_Lounge1
+  id: Cobweb_Cargo1
   type: 0
 --- !u!1001 &1980191038
 PrefabInstance:
@@ -89504,7 +89530,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 815679710487519849, guid: 4023e7469cd7cd646be43ed4bf3ab89b, type: 3}
       propertyPath: id
-      value: Bed_Cabin1
+      value: Bed_Cabin2
       objectReference: {fileID: 0}
     - target: {fileID: 1865559672410968718, guid: 4023e7469cd7cd646be43ed4bf3ab89b, type: 3}
       propertyPath: m_Name
@@ -90282,6 +90308,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2027339362089925630, guid: ed789793fd476c2849df17d221d2a3ee, type: 3}
+      propertyPath: m_TagString
+      value: Locked
+      objectReference: {fileID: 0}
     - target: {fileID: 4677647200618995721, guid: ed789793fd476c2849df17d221d2a3ee, type: 3}
       propertyPath: isLocked
       value: 1
@@ -94960,7 +94990,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Name
-      value: CabinsZone (1)
+      value: CabinZone4
       objectReference: {fileID: 0}
     - target: {fileID: 8392050729106514953, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
       propertyPath: m_Layer
@@ -95016,6 +95046,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8957925510683455249, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
   m_PrefabInstance: {fileID: 2107804265}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2107804267 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 528995161221002071, guid: 2215c286e3dd7f848a93b36771a295c2, type: 3}
+  m_PrefabInstance: {fileID: 2107804265}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b55e1a12b785ce347a8e74b9b77d5163, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::roomScript
 --- !u!1001 &2108205197
 PrefabInstance:
   m_ObjectHideFlags: 0
