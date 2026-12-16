@@ -6,7 +6,7 @@ using UnityEngine.UI;
 using UnityEngine.UIElements;
 
 
-public class Character : MonoBehaviour
+public class Character : MonoBehaviour, ISceneStateKey
 {
     public Character character;
     SpriteRenderer spriteRenderer;
@@ -15,19 +15,23 @@ public class Character : MonoBehaviour
     public string description;
     public Sprite sprite;
     public DialogueData[] dialogueData;
-    public List<string> clues = new List<string>();
+    [SaveAcrossScenes] public List<string> clues = new List<string>();
 
-    public List<string> statements = new List<string>();
-    public List<string> info = new List<string>();
+    [SaveAcrossScenes] public List<string> statements = new List<string>();
+    [SaveAcrossScenes] public List<string> info = new List<string>();
 
     [SerializeField]
     int maxTrust = 100;
 
+    [SaveAcrossScenes]
     int currentTrust = 49;
 
     public string NPCName => name;
     public int CurrentTrust => currentTrust;
     public int MaxTrust => maxTrust;
+
+    // NPCs are matched between scenes by their NPC name, not their GameObject name
+    public string SceneStateKey => NPCName;
 
     // Event that broadcasts updates to specific NPC UI Bar
     public UnityEvent<int, int> onTrustChanged;
