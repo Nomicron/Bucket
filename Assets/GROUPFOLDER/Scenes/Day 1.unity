@@ -7170,6 +7170,10 @@ PrefabInstance:
       propertyPath: cleaning
       value: 
       objectReference: {fileID: 738411343}
+    - target: {fileID: 2128226670206485422, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2491541963109695689, guid: aa74ebc9922ff0846b20400417a768b3, type: 3}
     - target: {fileID: 2413318748675267025, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: character
       value: 
@@ -7446,6 +7450,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6926313939974417546, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: m_Name
+      value: NewsDesc
+      objectReference: {fileID: 0}
     - target: {fileID: 6979831545885080365, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: character
       value: 
@@ -7529,6 +7537,10 @@ PrefabInstance:
     - target: {fileID: 8032781684913809528, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8060697796800924637, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -824
       objectReference: {fileID: 0}
     - target: {fileID: 8282308000877899908, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: playerCamera
@@ -7683,7 +7695,8 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1731845143}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7894950473288488661, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
@@ -7701,6 +7714,11 @@ MonoBehaviour:
 --- !u!224 &166440019 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3068844476620098788, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &166440020 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 606962601854778003, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
   m_PrefabInstance: {fileID: 166440017}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &170234997
@@ -94455,6 +94473,71 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 241635318686603942, guid: 644c165479973d8bab18208b82c101bf, type: 3}
   m_PrefabInstance: {fileID: 2139074760}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2139876838
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 135211740106470919, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: image
+      value: 
+      objectReference: {fileID: 166440020}
+    - target: {fileID: 135211740106470919, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: evidenceName
+      value: Newspaper
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -14.632
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.922
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.277
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5761645
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.03457189
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.81623757
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.024403524
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 109.565
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597774694366169853, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -4.851
+      objectReference: {fileID: 0}
+    - target: {fileID: 3406681741929320519, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
+      propertyPath: m_Name
+      value: P_NewsPaper
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
 --- !u!1001 &2140445203
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -96998,3 +97081,4 @@ SceneRoots:
   - {fileID: 2105915373}
   - {fileID: 545958215}
   - {fileID: 664574311}
+  - {fileID: 2139876838}
