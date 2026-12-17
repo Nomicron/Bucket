@@ -59,6 +59,7 @@ public class Character : MonoBehaviour, ISceneStateKey
         {
             statements.Add(a);
             S_Notification.Instance.ShowNotification(NotificationChange.Clue);
+            if (S_AudioManager.Instance != null) S_AudioManager.Instance.PlayClueMusic();
         }
     }
 
@@ -70,6 +71,7 @@ public class Character : MonoBehaviour, ISceneStateKey
         }
         info.Add(text);
         S_Notification.Instance.ShowNotification(NotificationChange.Clue);
+        if (S_AudioManager.Instance != null) S_AudioManager.Instance.PlayClueMusic();
     }
 
     void Start()
