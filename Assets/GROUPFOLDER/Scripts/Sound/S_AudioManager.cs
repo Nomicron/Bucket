@@ -10,6 +10,10 @@ public class S_AudioManager : MonoBehaviour
     [SerializeField] private AudioClip[] musicClip;
     [SerializeField] private AudioClip[] ambienceClip;
 
+    [Header("Named Sound Effects")]
+    [Tooltip("Plays when the player tries to open a locked door")]
+    [SerializeField] private AudioClip doorLockedSound;
+
     [Header("Audio Sources")]
     [SerializeField] private AudioSource sfxAudioSource;
     [SerializeField] private AudioSource musicAudioSource;
@@ -298,6 +302,18 @@ public class S_AudioManager : MonoBehaviour
             return;
         }
         sfxAudioSource.Play();
+    }
+
+    public void PlayDoorLockedSound()
+    {
+        PlaySfxOneShot(doorLockedSound);
+    }
+
+    // Plays a sound effect on top of whatever else is playing (doesn't cut other sfx off)
+    public void PlaySfxOneShot(AudioClip clip)
+    {
+        if (clip != null)
+            sfxAudioSource.PlayOneShot(clip);
     }
 
     // Plays one clip from the musicClip list (stops the background flow)
