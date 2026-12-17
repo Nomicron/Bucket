@@ -17,7 +17,11 @@ public class S_EvidencePicker : MonoBehaviour
 
             if (evidence.image == null) return;
 
-            evidence.image.SetActive(true);
+            // Goes through the closet manager so the picture is remembered for the next scene
+            if (S_ClosetManager.Instance != null)
+                S_ClosetManager.Instance.ShowEvidenceImage(evidence.image);
+            else
+                evidence.image.SetActive(true);
             evidence.gameObject.SetActive(false);
 
             if (S_ClosetManager.Instance != null)

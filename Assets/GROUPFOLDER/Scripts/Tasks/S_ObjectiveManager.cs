@@ -148,9 +148,9 @@ public class ObjectiveManager : MonoBehaviour
             hasCleaningSupplies = false;
 
             if (!string.IsNullOrEmpty(nextSceneName))
-                SceneManager.LoadScene(nextSceneName);
+                SceneStateBridge.LoadScene(nextSceneName);
             else
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+                SceneStateBridge.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
 
             return;
         }

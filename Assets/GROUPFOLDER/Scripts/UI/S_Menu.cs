@@ -25,6 +25,7 @@ public class S_Menu : MonoBehaviour
     // Call this method when the Play button is clicked
     public void PlayGame()
     {
+        SceneStateBridge.ClearAll(); // new game: forget any old progress
         SceneManager.LoadScene("Comic1");
     }
 
