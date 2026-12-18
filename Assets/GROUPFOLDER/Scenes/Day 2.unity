@@ -7320,6 +7320,10 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5568313350353381266, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6045483049324288868, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -7442,7 +7446,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8025453620901318847, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8032781684913809528, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_AnchorMax.y
@@ -7470,7 +7474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8275017120005827625, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8282308000877899908, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
       propertyPath: playerCamera
@@ -7546,6 +7550,16 @@ MonoBehaviour:
 --- !u!224 &166440020 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3068844476620098788, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &166440021 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 606962601854778003, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
+  m_PrefabInstance: {fileID: 166440017}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &166440022 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4573222443462759199, guid: 83d09c93dfa5e5143984db1b8823ebb1, type: 3}
   m_PrefabInstance: {fileID: 166440017}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &170234997
@@ -62088,7 +62102,7 @@ PrefabInstance:
     - target: {fileID: 135211740106470919, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 166440021}
     - target: {fileID: 135211740106470919, guid: 683f7d8e73d3bca4489a41d122453d1c, type: 3}
       propertyPath: isDocument
       value: 1
@@ -93761,7 +93775,7 @@ PrefabInstance:
     - target: {fileID: 9033329198027502670, guid: c32db1edde54a6b4aba7175c5d83341f, type: 3}
       propertyPath: image
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 166440022}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
