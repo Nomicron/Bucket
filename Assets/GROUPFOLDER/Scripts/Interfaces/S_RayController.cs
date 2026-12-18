@@ -10,6 +10,15 @@ public class RayController : MonoBehaviour
 
     public bool TryGetHit(out RaycastHit hit)
     {
+        //Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
+
+        //return Physics.Raycast(ray, out hit, rayRange);
+
+        hit = default;
+
+        if (!PauseController.CanInteractWithWorld)
+            return false;
+
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
 
         return Physics.Raycast(ray, out hit, rayRange);

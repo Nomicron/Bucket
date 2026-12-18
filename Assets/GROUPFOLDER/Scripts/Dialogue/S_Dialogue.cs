@@ -39,12 +39,15 @@ public class DialogueScript : MonoBehaviour
             optionManager.gameObject.SetActive(false);
         }
 
-        PauseController.SetPause(false);
+        //PauseController.SetPause(false);
     }
 
     // Update is called once per frame
     void Update()
     {
+
+        if (!PauseController.CanInteractWithWorld)
+            return;
 
         if (!startedDialogue) 
         {
