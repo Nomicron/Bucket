@@ -121,6 +121,12 @@ public class MoveObject : MonoBehaviour
                 {
                     StartCoroutine(DoorRoutine());
                 }
+                else
+                {
+                    // Locked: rattle sound (safes open their code UI instead, so skip them)
+                    if (S_AudioManager.Instance != null && GetComponent<S_SafeInteract>() == null)
+                        S_AudioManager.Instance.PlayDoorLockedSound();
+                }
             }
         }
     

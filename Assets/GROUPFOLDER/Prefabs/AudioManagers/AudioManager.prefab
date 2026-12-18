@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 428033268421006760}
   m_Layer: 0
   m_Name: BackgroundMusic
-  m_TagString: SoundController
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45,7 +45,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.25
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -174,7 +174,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.25
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -399,7 +399,7 @@ GameObject:
   - component: {fileID: 417676348208289999}
   m_Layer: 0
   m_Name: AudioManager
-  m_TagString: Untagged
+  m_TagString: SoundController
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -434,6 +434,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d4cb3ed51257314d98e2a2679dff138, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::S_AudioManager
+  doorLockedSound: {fileID: 8300000, guid: b502aefd5477b0c2bb0e3745bc07dd50, type: 3}
   sfxClip:
   - {fileID: 8300000, guid: cfd3ed8677e239d46a9849e0327c81b5, type: 3}
   - {fileID: 8300000, guid: b3f486a80eff68e4dbca27acbe8b1cf8, type: 3}
@@ -445,7 +446,6 @@ MonoBehaviour:
   - {fileID: 8300000, guid: df152a4bfbaaa5144844a3f0bc1287eb, type: 3}
   - {fileID: 8300000, guid: fe8e6aecbd4ce1040acb00bf001fb599, type: 3}
   - {fileID: 8300000, guid: 8548a9441ee96014297ef171c2129c4e, type: 3}
-  - {fileID: 8300000, guid: 0c79f9fb60a02df4d807125e838b69a0, type: 3}
   musicClip:
   - {fileID: 8300000, guid: 49e318a134860e34cb3aa7b73fe4f111, type: 3}
   - {fileID: 8300000, guid: 66527a1ff8efb3f4ebf923a94da042f6, type: 3}
@@ -454,3 +454,21 @@ MonoBehaviour:
   sfxAudioSource: {fileID: 6757108230021593188}
   musicAudioSource: {fileID: 428033268421006760}
   ambienceAudioSource: {fileID: 1053236021866964177}
+  backgroundStart: {fileID: 8300000, guid: 9c986994dc60d2d4db2fe3f687206421, type: 3}
+  backgroundStartLoopPoint: 4
+  backgroundStartVolume: 1
+  backgroundLoop: {fileID: 8300000, guid: 3d8088189d6368b4e8718de9dcf19b19, type: 3}
+  backgroundLoopVolume: 1
+  backgroundLong: {fileID: 8300000, guid: 49e318a134860e34cb3aa7b73fe4f111, type: 3}
+  loopsBeforeLong: 2
+  backgroundLongVolume: 2.8
+  backgroundLongLeadIn: 0.4104
+  backgroundLongLength: 157.612
+  longToCluesFadeTime: 1.5
+  backgroundToClues: {fileID: 8300000, guid: 504084975dda603478310fa9bb758f8e, type: 3}
+  cluesLoop: {fileID: 8300000, guid: 66527a1ff8efb3f4ebf923a94da042f6, type: 3}
+  cluesToBackground: {fileID: 8300000, guid: 4a08148ab2a436e4d9250ae36b885ce7, type: 3}
+  cluesLoopRepeats: 2
+  clueCooldown: 0
+  waitForLoopEnd: 1
+  barLength: 1.791

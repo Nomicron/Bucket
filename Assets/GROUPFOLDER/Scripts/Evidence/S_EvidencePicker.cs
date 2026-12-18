@@ -29,6 +29,9 @@ public class S_EvidencePicker : MonoBehaviour
                 S_ClosetManager.Instance.Unlock(evidence.evidenceName);
             }
 
+            if (S_AudioManager.Instance != null)
+                S_AudioManager.Instance.PlayClueMusic();
+
             if (!string.IsNullOrEmpty(evidence.evidenceText) && S_Notification.Instance != null)
             {
                 if (evidence.isDocument)

@@ -29,7 +29,7 @@ public class musicPlayerScript : ObjectiveMechanics
             musicDisk.StopPlaying();
             if (S_AudioManager.Instance != null)
             {
-                S_AudioManager.Instance.PlayMusicClip(0);
+                S_AudioManager.Instance.ResumeBackgroundMusic();
             }
         }
         else
