@@ -43,7 +43,7 @@ public class S_SafeScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Keyboard.current == null)
+        if (!isActive || Keyboard.current == null)
             return;
 
         if (Keyboard.current.wKey.wasPressedThisFrame)

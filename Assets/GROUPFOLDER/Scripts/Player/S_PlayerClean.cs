@@ -58,6 +58,9 @@ public class Cleaning : MonoBehaviour
         if (!input.isPressed)
             return;
 
+        if (!PauseController.CanInteractWithWorld)
+            return;
+
         if (CleaningModeController.InCleaningMode)
         {
             ExitCleaningMode();

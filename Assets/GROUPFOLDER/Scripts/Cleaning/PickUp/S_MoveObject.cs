@@ -98,6 +98,9 @@ public class MoveObject : MonoBehaviour
     }
     private void OnMouseDown()
     {
+        if (!PauseController.CanInteractWithWorld)
+            return;
+
         dist = Vector3.Distance(Camera.main.transform.position, transform.position);
         if(dist <= maxDist) 
         {
